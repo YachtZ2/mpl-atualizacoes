@@ -1,15 +1,15 @@
 {
-  "version": "0.5.4",
-  "notes": "Impressor mais simples: em cada modalidade aparecem só o volante comum e o especial (ex.: \"Quina\" e \"Quina especial\", \"Mega-Sena\" e \"Mega-Sena especial\"), os que já foram lidos na lotérica.\nOs especiais ainda não lidos aparecem com \"⚠ a testar\". Seus gabaritos e calibrações continuam iguais.",
-  "pub_date": "2026-11-18T20:50:52Z",
+  "version": "0.5.5",
+  "notes": "Quina especial confirmada na lotérica: o volante de 2 jogos foi lido no terminal, e o \"⚠ a testar\" saiu.",
+  "pub_date": "2026-11-22T11:09:08Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2lvOEZ5a1hVNXFoMnFUWHViNW5IRjhSTTkwcEFmUGE4TTlsOWt4UVZCeEdLQTRyUllXL1dVSDZRQmJTUkh5d0NjUnpPQjg1eUZXTGwva0Z4Tlc2Z2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDM1MDUyCWZpbGU6TVBMXzAuNS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuNApVTXhuajFvOVliajlBMzlWMlZEMXQzcVVnZXYxVXZtYzNINlJWbG1vaUw5L0E2UWZGRFJPcjIvZ2RXcEFJdlErc0hjaVUvcTdid0tmOXRyNlVuL2JDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.5.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb28rL2l5WlRqelJWTUw2K1NBc3RKQ25KVjVFbGxKbENaL2xtZm9DQmRIU05mWXFTQ0lwa1B4RUh4VkhyazdVT2lZNlQ1RHBVUHpuZVZ6Q3hrSG5PMVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MzQ1NzQ4CWZpbGU6TVBMXzAuNS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuNQpTSjdpSmk0MEYwTDlRbEZaWXN0UXhiT2hTMTBmSlYyZVljVVRHSnJKazZjV1JoTm83SHA2ZWY5ZWNDM2s1Rk5Ga1VoT3o2cy9qTlFxeWFaQWFXNldBdz09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.5.5_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2lvOEZ5a1hVNXFoMnFUWHViNW5IRjhSTTkwcEFmUGE4TTlsOWt4UVZCeEdLQTRyUllXL1dVSDZRQmJTUkh5d0NjUnpPQjg1eUZXTGwva0Z4Tlc2Z2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDM1MDUyCWZpbGU6TVBMXzAuNS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuNApVTXhuajFvOVliajlBMzlWMlZEMXQzcVVnZXYxVXZtYzNINlJWbG1vaUw5L0E2UWZGRFJPcjIvZ2RXcEFJdlErc0hjaVUvcTdid0tmOXRyNlVuL2JDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.5.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb28rL2l5WlRqelJWTUw2K1NBc3RKQ25KVjVFbGxKbENaL2xtZm9DQmRIU05mWXFTQ0lwa1B4RUh4VkhyazdVT2lZNlQ1RHBVUHpuZVZ6Q3hrSG5PMVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MzQ1NzQ4CWZpbGU6TVBMXzAuNS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuNQpTSjdpSmk0MEYwTDlRbEZaWXN0UXhiT2hTMTBmSlYyZVljVVRHSnJKazZjV1JoTm83SHA2ZWY5ZWNDM2s1Rk5Ga1VoT3o2cy9qTlFxeWFaQWFXNldBdz09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.5.5_x64-setup.exe"
     }
   }
 }
