@@ -1,15 +1,15 @@
 {
-  "version": "0.5.5",
-  "notes": "Quina especial confirmada na lotérica: o volante de 2 jogos foi lido no terminal, e o \"⚠ a testar\" saiu.",
-  "pub_date": "2026-11-22T11:09:08Z",
+  "version": "0.5.6",
+  "notes": "Busca do último concurso corrigida: quando a fonte informa um concurso atrasado (ex.: 3834 com o 3835 já no site da Caixa), o MPL agora pergunta à Caixa pelo seguinte e traz o concurso novo. Se o resultado vier do espelho não oficial, a tela avisa.",
+  "pub_date": "2026-11-23T01:13:07Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb28rL2l5WlRqelJWTUw2K1NBc3RKQ25KVjVFbGxKbENaL2xtZm9DQmRIU05mWXFTQ0lwa1B4RUh4VkhyazdVT2lZNlQ1RHBVUHpuZVZ6Q3hrSG5PMVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MzQ1NzQ4CWZpbGU6TVBMXzAuNS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuNQpTSjdpSmk0MEYwTDlRbEZaWXN0UXhiT2hTMTBmSlYyZVljVVRHSnJKazZjV1JoTm83SHA2ZWY5ZWNDM2s1Rk5Ga1VoT3o2cy9qTlFxeWFaQWFXNldBdz09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.5.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3ZBVHA5RzlRRFBxVkZxL0ZZT0pCS040SGw0dm5DVk5FV1BJZGwxVWdkc3VXZHhjVmErKzVqUDY2SlN0eUZsdlUvYTZobWZPRUlneU5Yc0NPN3ZmWkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Mzk2Mzg3CWZpbGU6TVBMXzAuNS42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuNgpEWDg4aG1PWEx6NVc3bEZyUXF6RkxEQjROMHJwb1A1UHNEQk1UUlRNNnRDNldiYkFuelQvQlBTYTNQYnZiS25ON3JLUVFGR01BcE5PeGNJUVQxc3lEUT09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.5.6_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb28rL2l5WlRqelJWTUw2K1NBc3RKQ25KVjVFbGxKbENaL2xtZm9DQmRIU05mWXFTQ0lwa1B4RUh4VkhyazdVT2lZNlQ1RHBVUHpuZVZ6Q3hrSG5PMVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MzQ1NzQ4CWZpbGU6TVBMXzAuNS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuNQpTSjdpSmk0MEYwTDlRbEZaWXN0UXhiT2hTMTBmSlYyZVljVVRHSnJKazZjV1JoTm83SHA2ZWY5ZWNDM2s1Rk5Ga1VoT3o2cy9qTlFxeWFaQWFXNldBdz09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.5.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3ZBVHA5RzlRRFBxVkZxL0ZZT0pCS040SGw0dm5DVk5FV1BJZGwxVWdkc3VXZHhjVmErKzVqUDY2SlN0eUZsdlUvYTZobWZPRUlneU5Yc0NPN3ZmWkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Mzk2Mzg3CWZpbGU6TVBMXzAuNS42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuNgpEWDg4aG1PWEx6NVc3bEZyUXF6RkxEQjROMHJwb1A1UHNEQk1UUlRNNnRDNldiYkFuelQvQlBTYTNQYnZiS25ON3JLUVFGR01BcE5PeGNJUVQxc3lEUT09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.5.6_x64-setup.exe"
     }
   }
 }
