@@ -1,15 +1,15 @@
 {
-  "version": "0.5.6",
-  "notes": "Busca do último concurso corrigida: quando a fonte informa um concurso atrasado (ex.: 3834 com o 3835 já no site da Caixa), o MPL agora pergunta à Caixa pelo seguinte e traz o concurso novo. Se o resultado vier do espelho não oficial, a tela avisa.",
-  "pub_date": "2026-11-23T01:13:07Z",
+  "version": "0.5.7",
+  "notes": "Nova aba 📜 Ficha completa na Visão 720 (Lab Quant): para cada dezena, em quantos % dos concursos ela saiu em cada situação do histórico (fase do ciclo, depois de outra dezena, ausência, teia de relação, sequências, quadrantes, soma, paridade, volante, primos e outros), sempre com o número de casos e o % normal ao lado.\nNo mapa parcial, o MPL avisa quando o mapa começa ou termina no meio de um ciclo.\nÉ estatística do histórico, não promessa de resultado.",
+  "pub_date": "2026-11-27T13:25:19Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3ZBVHA5RzlRRFBxVkZxL0ZZT0pCS040SGw0dm5DVk5FV1BJZGwxVWdkc3VXZHhjVmErKzVqUDY2SlN0eUZsdlUvYTZobWZPRUlneU5Yc0NPN3ZmWkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Mzk2Mzg3CWZpbGU6TVBMXzAuNS42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuNgpEWDg4aG1PWEx6NVc3bEZyUXF6RkxEQjROMHJwb1A1UHNEQk1UUlRNNnRDNldiYkFuelQvQlBTYTNQYnZiS25ON3JLUVFGR01BcE5PeGNJUVQxc3lEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.5.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3R0QXdGYXVmMktsOVVmdUVwbTZSUDRPeUx0UHBETkIvY3VxMzRDMDJxUUY3N25ua2d5K3NrUjYzQ3RJOUJDMXZxcnVGSkdzYndzTWl3MmZiUnBZMEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzg1OTE5CWZpbGU6TVBMXzAuNS43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuNwpyT1o2aEYvc3dqek9KeFZtdkUvRzNhVWVGcjJsNUZYMDRBQkZzUy9abzRpM3RDUElMbEkvQmNzVE95dWVPZ1UzeFVXU2Ezd25DSFg5S2dlOEh6bTRBQT09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.5.7_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3ZBVHA5RzlRRFBxVkZxL0ZZT0pCS040SGw0dm5DVk5FV1BJZGwxVWdkc3VXZHhjVmErKzVqUDY2SlN0eUZsdlUvYTZobWZPRUlneU5Yc0NPN3ZmWkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Mzk2Mzg3CWZpbGU6TVBMXzAuNS42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuNgpEWDg4aG1PWEx6NVc3bEZyUXF6RkxEQjROMHJwb1A1UHNEQk1UUlRNNnRDNldiYkFuelQvQlBTYTNQYnZiS25ON3JLUVFGR01BcE5PeGNJUVQxc3lEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.5.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3R0QXdGYXVmMktsOVVmdUVwbTZSUDRPeUx0UHBETkIvY3VxMzRDMDJxUUY3N25ua2d5K3NrUjYzQ3RJOUJDMXZxcnVGSkdzYndzTWl3MmZiUnBZMEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzg1OTE5CWZpbGU6TVBMXzAuNS43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuNwpyT1o2aEYvc3dqek9KeFZtdkUvRzNhVWVGcjJsNUZYMDRBQkZzUy9abzRpM3RDUElMbEkvQmNzVE95dWVPZ1UzeFVXU2Ezd25DSFg5S2dlOEh6bTRBQT09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.5.7_x64-setup.exe"
     }
   }
 }
