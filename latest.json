@@ -1,15 +1,15 @@
 {
-  "version": "0.5.8",
-  "notes": "Ao salvar um arquivo (relatório, TXT, CSV, cópia de segurança), o MPL abre a janela do Windows para você escolher a pasta; o nome já vem sugerido.\nA 📜 Ficha 720 mudou para 🔬 Análise (recurso Pro).\nCorrigido: com o mapa invertido, o aviso agora aparece na hora.",
-  "pub_date": "2026-11-28T02:11:56Z",
+  "version": "0.5.9",
+  "notes": "Novo na 📜 Ficha 720 (Análise, Pro): 🎯 Próximo concurso. Para cada dezena, o % estatístico que a Ficha dá pelas situações já conhecidas antes do sorteio (rodada do ciclo, faltantes, ausência, último concurso), e o 🌡 termômetro, que confere concurso a concurso se esse % se confirma.\nÉ estatística do histórico, não promessa de resultado.",
+  "pub_date": "2026-11-28T11:31:58Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3FEQUVGZ2hRalpwaDhadEYvcnFIaHQzNVlKV05vK1ErcC8wU0pBNzFXY3FqRjVnM1hXSXdqa0o3TU9LZWdUWXVSRGFhOHV1QkR2bzJYYW1OcVd5UVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODMxOTE2CWZpbGU6TVBMXzAuNS44X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuOApiQm4vd3pmclZLeTEvaVJ2Uy9OVjNydkZuUWhTSXdLT2RNOFJDbzBGVXJNNWlPSm1ZRkNLbVF3TU1NdHFURUM2VGxXSUJlYlAzdVlIVVNPUkZENnVDQT09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.5.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3BuU002b3JTUWV0eTluVXk0SHdNT0N2MEF3ejd1S2k4NjJxSks1VnFIcmdsZGZoZ3hnK0hZa1JzQ003Mk1sSEVva0JvUFd2eUs4bFRUS0Q2cWpCdkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODY1NTE4CWZpbGU6TVBMXzAuNS45X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuOQptOUZPb3kwOHpaM1lxRGVhYUl5bjlncmQ5YWRJWVF4S1Y0T3pCbkFDcmNmRWgyMjcyMkdsQ3VMS0xVQnQ3dWdYVzFiODlrVGxPZjhld1M4TkF4SDNDUT09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.5.9_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3FEQUVGZ2hRalpwaDhadEYvcnFIaHQzNVlKV05vK1ErcC8wU0pBNzFXY3FqRjVnM1hXSXdqa0o3TU9LZWdUWXVSRGFhOHV1QkR2bzJYYW1OcVd5UVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODMxOTE2CWZpbGU6TVBMXzAuNS44X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuOApiQm4vd3pmclZLeTEvaVJ2Uy9OVjNydkZuUWhTSXdLT2RNOFJDbzBGVXJNNWlPSm1ZRkNLbVF3TU1NdHFURUM2VGxXSUJlYlAzdVlIVVNPUkZENnVDQT09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.5.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3BuU002b3JTUWV0eTluVXk0SHdNT0N2MEF3ejd1S2k4NjJxSks1VnFIcmdsZGZoZ3hnK0hZa1JzQ003Mk1sSEVva0JvUFd2eUs4bFRUS0Q2cWpCdkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODY1NTE4CWZpbGU6TVBMXzAuNS45X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuOQptOUZPb3kwOHpaM1lxRGVhYUl5bjlncmQ5YWRJWVF4S1Y0T3pCbkFDcmNmRWgyMjcyMkdsQ3VMS0xVQnQ3dWdYVzFiODlrVGxPZjhld1M4TkF4SDNDUT09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.5.9_x64-setup.exe"
     }
   }
 }
