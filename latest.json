@@ -1,15 +1,15 @@
 {
-  "version": "0.5.10",
-  "notes": "No 🎯 Próximo concurso da Ficha 720: 🧭 Perfil do sorteio (as faixas mais comuns de soma, pares, moldura, primos, repetidas, quadrantes e números seguidos, com termômetro).\nNo 🧪 modo teste, o botão Revelar confere as primeiras do ranking da Ficha nos concursos escondidos (ranking congelado e andando), contra o acaso.",
-  "pub_date": "2026-11-28T14:19:41Z",
+  "version": "0.5.11",
+  "notes": "⚡ Jogos prontos: 🎯 mistura do RR com dezenas de fora em cada jogo (na Lotofácil, 12 do RR + 3 de fora). Medido andando para frente: jogos só do RR ficam no \"tudo ou nada\" (na Lotofácil, 1 em cada 3 concursos sem nenhum premiado entre 50 jogos); com a mistura, os prêmios ficam mais regulares. Desligando a mistura, aparece o aviso.\n\"Parecido demais\" agora acompanha o tamanho do jogo: o MPL mostra quantas dezenas dois jogos dividem no mínimo e em média, e avisa antes de gerar quando o número escolhido é impossível (era o que zerava os jogos de 17 dezenas).\nOs jogos de uma mesma geração ficam menos parecidos entre si (no Dia de Sorte, jogos de 7 podiam dividir 5 dezenas).\nOpção nova: não repetir as apostas registradas dos últimos 10 concursos, e um contador de quantos jogos foram recusados por isso.",
+  "pub_date": "2026-11-28T22:00:30Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3VONmEwMjBEZXV0K0k3R2FyMmIzTS8ydTZGS1hZd3czTFZDNE1nV05sNGl6L21ZaU9yMCtJejArWlJQM3BkcjVLR0Rhd1cwQW1MMWtzMWlEUzB6K2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc1NTgxCWZpbGU6TVBMXzAuNS4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjEwClpOL3JpNU5naVF3M0VvbjgvalQwRG1BZ2R1MVdMN2JjOUNOT0hzMEhPTzBnaWNsSkJIQWJGTU5HcjI1aEQrOEtMQy9EcWk1TTd5aU52TzlwVUdNSkJnPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.5.10_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3JhNUJrbmtFSTVPVDF3dE9jYjFHRDhDU05GY2hPckpCa2tYWTVseHdPL002bFNaVjNCdnZWUmpXTlFNN2tNRzNqM1VzL1ZaS1NPN2l0T0hkcmt0UlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTAzMjMwCWZpbGU6TVBMXzAuNS4xMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjExCkRJVWU4ZHRwcmNWb0t3NmlMM0p5UTBFcTlEMERaMCtLSzNSTXVWUHBINWRzNFlTMUFiWTJQU1BBR3lBcmZYNHVNbm8zN1NEMzV6VTVkRzVQWlM1eUJBPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.5.11_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3VONmEwMjBEZXV0K0k3R2FyMmIzTS8ydTZGS1hZd3czTFZDNE1nV05sNGl6L21ZaU9yMCtJejArWlJQM3BkcjVLR0Rhd1cwQW1MMWtzMWlEUzB6K2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc1NTgxCWZpbGU6TVBMXzAuNS4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjEwClpOL3JpNU5naVF3M0VvbjgvalQwRG1BZ2R1MVdMN2JjOUNOT0hzMEhPTzBnaWNsSkJIQWJGTU5HcjI1aEQrOEtMQy9EcWk1TTd5aU52TzlwVUdNSkJnPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.5.10_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3JhNUJrbmtFSTVPVDF3dE9jYjFHRDhDU05GY2hPckpCa2tYWTVseHdPL002bFNaVjNCdnZWUmpXTlFNN2tNRzNqM1VzL1ZaS1NPN2l0T0hkcmt0UlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTAzMjMwCWZpbGU6TVBMXzAuNS4xMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjExCkRJVWU4ZHRwcmNWb0t3NmlMM0p5UTBFcTlEMERaMCtLSzNSTXVWUHBINWRzNFlTMUFiWTJQU1BBR3lBcmZYNHVNbm8zN1NEMzV6VTVkRzVQWlM1eUJBPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.5.11_x64-setup.exe"
     }
   }
 }
