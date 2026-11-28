@@ -1,15 +1,15 @@
 {
-  "version": "0.5.9",
-  "notes": "Novo na 📜 Ficha 720 (Análise, Pro): 🎯 Próximo concurso. Para cada dezena, o % estatístico que a Ficha dá pelas situações já conhecidas antes do sorteio (rodada do ciclo, faltantes, ausência, último concurso), e o 🌡 termômetro, que confere concurso a concurso se esse % se confirma.\nÉ estatística do histórico, não promessa de resultado.",
-  "pub_date": "2026-11-28T11:31:58Z",
+  "version": "0.5.10",
+  "notes": "No 🎯 Próximo concurso da Ficha 720: 🧭 Perfil do sorteio (as faixas mais comuns de soma, pares, moldura, primos, repetidas, quadrantes e números seguidos, com termômetro).\nNo 🧪 modo teste, o botão Revelar confere as primeiras do ranking da Ficha nos concursos escondidos (ranking congelado e andando), contra o acaso.",
+  "pub_date": "2026-11-28T14:19:41Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3BuU002b3JTUWV0eTluVXk0SHdNT0N2MEF3ejd1S2k4NjJxSks1VnFIcmdsZGZoZ3hnK0hZa1JzQ003Mk1sSEVva0JvUFd2eUs4bFRUS0Q2cWpCdkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODY1NTE4CWZpbGU6TVBMXzAuNS45X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuOQptOUZPb3kwOHpaM1lxRGVhYUl5bjlncmQ5YWRJWVF4S1Y0T3pCbkFDcmNmRWgyMjcyMkdsQ3VMS0xVQnQ3dWdYVzFiODlrVGxPZjhld1M4TkF4SDNDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.5.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3VONmEwMjBEZXV0K0k3R2FyMmIzTS8ydTZGS1hZd3czTFZDNE1nV05sNGl6L21ZaU9yMCtJejArWlJQM3BkcjVLR0Rhd1cwQW1MMWtzMWlEUzB6K2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc1NTgxCWZpbGU6TVBMXzAuNS4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjEwClpOL3JpNU5naVF3M0VvbjgvalQwRG1BZ2R1MVdMN2JjOUNOT0hzMEhPTzBnaWNsSkJIQWJGTU5HcjI1aEQrOEtMQy9EcWk1TTd5aU52TzlwVUdNSkJnPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.5.10_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3BuU002b3JTUWV0eTluVXk0SHdNT0N2MEF3ejd1S2k4NjJxSks1VnFIcmdsZGZoZ3hnK0hZa1JzQ003Mk1sSEVva0JvUFd2eUs4bFRUS0Q2cWpCdkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODY1NTE4CWZpbGU6TVBMXzAuNS45X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuOQptOUZPb3kwOHpaM1lxRGVhYUl5bjlncmQ5YWRJWVF4S1Y0T3pCbkFDcmNmRWgyMjcyMkdsQ3VMS0xVQnQ3dWdYVzFiODlrVGxPZjhld1M4TkF4SDNDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.5.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3VONmEwMjBEZXV0K0k3R2FyMmIzTS8ydTZGS1hZd3czTFZDNE1nV05sNGl6L21ZaU9yMCtJejArWlJQM3BkcjVLR0Rhd1cwQW1MMWtzMWlEUzB6K2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc1NTgxCWZpbGU6TVBMXzAuNS4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjEwClpOL3JpNU5naVF3M0VvbjgvalQwRG1BZ2R1MVdMN2JjOUNOT0hzMEhPTzBnaWNsSkJIQWJGTU5HcjI1aEQrOEtMQy9EcWk1TTd5aU52TzlwVUdNSkJnPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.5.10_x64-setup.exe"
     }
   }
 }
