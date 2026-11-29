@@ -1,15 +1,15 @@
 {
-  "version": "0.6.0",
-  "notes": "Começo do MPL 2.0 por dentro: visual novo \"Expedição\" por cima das telas de sempre (nenhuma função mudou).\nMenu lateral por grupos, na ordem nova (Jogos prontos, Diário de bordo, Conferidor, Base, Análise, Radar, Montar jogos, Impressor, Lab Quant), com os ícones novos e o modo Simples/Avançado.\nCabeçalho com o nome da tela, 💡 Como ler (explica a tela aberta) e 🔊/🔇: um tema de fundo suave, gerado pelo próprio programa, que você liga e desliga quando quiser.\nLetras novas, embutidas no programa, e o ícone novo do MPL.\n✨ Animações: \"menos\" no pé do menu (também respeita o ajuste do Windows). A impressão continua exatamente igual.",
-  "pub_date": "2026-11-28T23:31:42Z",
+  "version": "0.7.0",
+  "notes": "Entrada nova do MPL 2.0:\n🧭 Roleta nova das modalidades: gire tocando numa fatia (ou nas setas do teclado); ao lado, concursos na base e o último resultado. Embaixo, os últimos sorteios, com NOVO quando chegou concurso desde a sua última visita. O TROCAR do menu abre essa roleta e volta para a mesma tela.\n🛤 Encruzilhada: escolha o caminho Simples (jogos prontos) ou Avançado (base, análises, radar e Lab Quant). Marque \"Não mostrar de novo\" para ir direto.\nNa primeira vez: aviso +18 (com onde buscar ajuda) e o download das bases de todas as modalidades, com a lista de prontas.\n🗺 Passeio guiado de 5 passos para quem está começando. Em Ajuda, \"Telas de boas-vindas\" revê tudo isso.",
+  "pub_date": "2026-11-29T06:39:25Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb25aVG5QVElNNGJyUTI3MUdVSlh5RW90ZFZiT3BnTmJUREJzVE15VUZvZFRVL1hndVV1NFhwWGJmaUJVdDZJcTZ0UnExLzVDUXZZUU0zQjRtODZHeFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTA4NzAyCWZpbGU6TVBMXzAuNi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMAprSXB0R25QNzNZQVkvMk1DTEhPWENZZ21UYjk0d2FoaE1tbVlyRC9UMWwrWUFhN0l5cHhqYVZLck1VUFlXaVMrUldOcXFuakY5Q1JQT2RtRzgwV1ZEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.6.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2hvSUlIRnJLb1lzQWdKamc1RG5hTU9VVERjMHZINHBILzlMaDVjSmJncit2cFJWRW1oMyt1bjdzcmh1R09qWjRtbjNtREVaaUxYck5IM24yK3AzTXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM0MzY1CWZpbGU6TVBMXzAuNy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMApncStFdFo4WkZwMlRyRmlGUUZPci9hVVFaRGt1a1BIOGREbzY0OHE2dGIzNkhCN2tzVENkRksrWWVHUnBKQjdtRU9ZSms2bnRWc1lJb2JyalBaNmhBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.7.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb25aVG5QVElNNGJyUTI3MUdVSlh5RW90ZFZiT3BnTmJUREJzVE15VUZvZFRVL1hndVV1NFhwWGJmaUJVdDZJcTZ0UnExLzVDUXZZUU0zQjRtODZHeFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTA4NzAyCWZpbGU6TVBMXzAuNi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMAprSXB0R25QNzNZQVkvMk1DTEhPWENZZ21UYjk0d2FoaE1tbVlyRC9UMWwrWUFhN0l5cHhqYVZLck1VUFlXaVMrUldOcXFuakY5Q1JQT2RtRzgwV1ZEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.6.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2hvSUlIRnJLb1lzQWdKamc1RG5hTU9VVERjMHZINHBILzlMaDVjSmJncit2cFJWRW1oMyt1bjdzcmh1R09qWjRtbjNtREVaaUxYck5IM24yK3AzTXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM0MzY1CWZpbGU6TVBMXzAuNy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMApncStFdFo4WkZwMlRyRmlGUUZPci9hVVFaRGt1a1BIOGREbzY0OHE2dGIzNkhCN2tzVENkRksrWWVHUnBKQjdtRU9ZSms2bnRWc1lJb2JyalBaNmhBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.7.0_x64-setup.exe"
     }
   }
 }
