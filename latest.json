@@ -1,15 +1,15 @@
 {
-  "version": "0.7.1",
-  "notes": "Ajustes da entrada:\n🆕 A roleta pergunta à Caixa o último concurso de cada modalidade: NOVO na faixa e no painel quando a Caixa já tem concurso que a sua base ainda não tem (é só usar Atualizar base).\n🛤 No menu, o botão Encruzilhada (no lugar de Simples/Avançado) troca de caminho a qualquer momento, com \"Continuar onde eu estava\". Depois do TROCAR, a Encruzilhada aparece de novo.\n🗺 Passeio guiado para cada caminho (Simples, 5 passos; Avançado, 7 passos), oferecido logo depois de escolher o caminho. Na Ajuda também há o completo.\nRoleta com o selo centralizado e todos os nomes de pé; animação da Encruzilhada com o dobro do tempo.",
-  "pub_date": "2026-11-30T01:00:52Z",
+  "version": "0.8.0",
+  "notes": "Jogos prontos novos:\n🗺 Mesa de jogos: os controles à esquerda (quantos jogos com − e +, dezenas em botões) e os jogos à direita, em cartões sobre a mesa, com a soma de cada um. O motor e as opções são os de sempre.\n✏ Desenhar meu jogo: marque no volante e o MPL confere a soma, as repetidas do último e se já saiu igual. Dá para completar com o MPL, guardar, registrar como aposta, imprimir e copiar.\n📋 Modo cópia: um jogo por vez, na ordem do volante, para marcar no site oficial; o andamento mostra o que já foi copiado.\nNo menu, Jogos prontos ganhou três itens: Jogos prontos · Desenhar meu jogo · Modo cópia.",
+  "pub_date": "2026-11-30T08:13:49Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3V1ckF4a1IwcXltSVpoTDBNSkUwVmU3MFpaK1Q3VzNkRGhoejZyUEFDUHZqMXBQZTR3azYxQXdZSE53UjdTaEhJWUJUZE5uSWdrQk9QZHlURk5JR1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAwNDUyCWZpbGU6TVBMXzAuNy4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMQp1M0FkZnBhb1NTTEpvbXQwdUI0aXJ0cG1ETkFteDFMMXVJZ3ZMY1N6NmhTSzAzREFQTENPQ0xHUHVtU0dpaFQ5QkVtNThRNk96UXYvUTFPdlRzUEdCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.7.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3RVOUdScUVhV1Bqa2plTmUvSDBVYXNXTDlvc1VpVTFDUHBpSFpzZjF0K0NuSlIzaStDekNDbEVhSGNQeDRsYTVvcm5FblZCNGVKRUY5dGRHZ0tvTlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI2NDI5CWZpbGU6TVBMXzAuOC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjguMApsYUpqYzlqMm9hNWJYR2F5d01xM0NzRWJsVmFhOWNiSEJlejZmOE1ocHpaa3NCNDl6WVVINFg1L1ZQb2F5U2MwRnM5NG5JU3ZDNTVxbTFNMmlCRG9BQT09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.8.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3V1ckF4a1IwcXltSVpoTDBNSkUwVmU3MFpaK1Q3VzNkRGhoejZyUEFDUHZqMXBQZTR3azYxQXdZSE53UjdTaEhJWUJUZE5uSWdrQk9QZHlURk5JR1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAwNDUyCWZpbGU6TVBMXzAuNy4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMQp1M0FkZnBhb1NTTEpvbXQwdUI0aXJ0cG1ETkFteDFMMXVJZ3ZMY1N6NmhTSzAzREFQTENPQ0xHUHVtU0dpaFQ5QkVtNThRNk96UXYvUTFPdlRzUEdCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.7.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3RVOUdScUVhV1Bqa2plTmUvSDBVYXNXTDlvc1VpVTFDUHBpSFpzZjF0K0NuSlIzaStDekNDbEVhSGNQeDRsYTVvcm5FblZCNGVKRUY5dGRHZ0tvTlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI2NDI5CWZpbGU6TVBMXzAuOC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjguMApsYUpqYzlqMm9hNWJYR2F5d01xM0NzRWJsVmFhOWNiSEJlejZmOE1ocHpaa3NCNDl6WVVINFg1L1ZQb2F5U2MwRnM5NG5JU3ZDNTVxbTFNMmlCRG9BQT09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.8.0_x64-setup.exe"
     }
   }
 }
