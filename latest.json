@@ -1,15 +1,15 @@
 {
-  "version": "0.8.0",
-  "notes": "Jogos prontos novos:\n🗺 Mesa de jogos: os controles à esquerda (quantos jogos com − e +, dezenas em botões) e os jogos à direita, em cartões sobre a mesa, com a soma de cada um. O motor e as opções são os de sempre.\n✏ Desenhar meu jogo: marque no volante e o MPL confere a soma, as repetidas do último e se já saiu igual. Dá para completar com o MPL, guardar, registrar como aposta, imprimir e copiar.\n📋 Modo cópia: um jogo por vez, na ordem do volante, para marcar no site oficial; o andamento mostra o que já foi copiado.\nNo menu, Jogos prontos ganhou três itens: Jogos prontos · Desenhar meu jogo · Modo cópia.",
-  "pub_date": "2026-11-30T08:13:49Z",
+  "version": "0.8.1",
+  "notes": "Ajustes dos Jogos prontos: o campo Quantos jogos ficou só com − e + (sem as setinhas), e o \"Completar com o MPL\" do Desenhar meu jogo passa a contar no limite de pedidos por dia do plano grátis.",
+  "pub_date": "2026-11-30T09:57:30Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3RVOUdScUVhV1Bqa2plTmUvSDBVYXNXTDlvc1VpVTFDUHBpSFpzZjF0K0NuSlIzaStDekNDbEVhSGNQeDRsYTVvcm5FblZCNGVKRUY5dGRHZ0tvTlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI2NDI5CWZpbGU6TVBMXzAuOC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjguMApsYUpqYzlqMm9hNWJYR2F5d01xM0NzRWJsVmFhOWNiSEJlejZmOE1ocHpaa3NCNDl6WVVINFg1L1ZQb2F5U2MwRnM5NG5JU3ZDNTVxbTFNMmlCRG9BQT09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.8.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3NOQlVHT0hBTGoxZXV0SHloajdSbkp6SlJmQ3M3NzJWV0tMWkJEN0pGUnVFK0tQSkJ0SVRuMnNybmo3QlhzOGpRUVZYUlhMZmdKbi9mQU55bXVIVVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDMyNjUwCWZpbGU6TVBMXzAuOC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjguMQpSbUQ2RFFneEVTQ3cxSUhkejAzdE1yZGNHY0tBUlQybUZIS2hERzNnalNPZkZGTDlVdHhFVWdZc2kvdHMva0l1bnBXTWNya1hPdGpOeTNjMnpwMTBDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.8.1_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3RVOUdScUVhV1Bqa2plTmUvSDBVYXNXTDlvc1VpVTFDUHBpSFpzZjF0K0NuSlIzaStDekNDbEVhSGNQeDRsYTVvcm5FblZCNGVKRUY5dGRHZ0tvTlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI2NDI5CWZpbGU6TVBMXzAuOC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjguMApsYUpqYzlqMm9hNWJYR2F5d01xM0NzRWJsVmFhOWNiSEJlejZmOE1ocHpaa3NCNDl6WVVINFg1L1ZQb2F5U2MwRnM5NG5JU3ZDNTVxbTFNMmlCRG9BQT09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.8.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3NOQlVHT0hBTGoxZXV0SHloajdSbkp6SlJmQ3M3NzJWV0tMWkJEN0pGUnVFK0tQSkJ0SVRuMnNybmo3QlhzOGpRUVZYUlhMZmdKbi9mQU55bXVIVVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDMyNjUwCWZpbGU6TVBMXzAuOC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjguMQpSbUQ2RFFneEVTQ3cxSUhkejAzdE1yZGNHY0tBUlQybUZIS2hERzNnalNPZkZGTDlVdHhFVWdZc2kvdHMva0l1bnBXTWNya1hPdGpOeTNjMnpwMTBDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.8.1_x64-setup.exe"
     }
   }
 }
