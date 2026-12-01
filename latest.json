@@ -1,15 +1,15 @@
 {
-  "version": "0.8.3",
-  "notes": "🏆 Conferidor: o quadro \"Jogos premiados\" mostra todos os jogos com prêmio, o total por faixa (ex.: 4 × 11 acertos + 1 × 12 acertos = R$ 42,00) e a memória de cálculo de cada um. Na lista, os premiados ficam em destaque e há \"Mostrar só os premiados\".",
-  "pub_date": "2026-12-01T08:25:52Z",
+  "version": "0.8.4",
+  "notes": "🎟 Conferência das apostas corrigida: ao trocar de modalidade (pela roleta ou pelo TROCAR), o MPL podia conferir as apostas com os sorteios da modalidade anterior (ex.: Lotofácil conferida com a Quina). Agora isso não acontece, e as conferências que ficaram erradas são refeitas sozinhas com o sorteio certo. Nenhuma aposta é apagada.\n💰 Prêmios corrigidos: os prêmios com centavos que vinham do espelho (Atualização rápida e primeira vez) apareciam 10 ou 100 vezes maiores (ex.: Super Sete). A leitura foi corrigida e, com internet, o MPL conserta uma vez, em cada modalidade, só os valores que vieram errados. Um 💡 avisa quando algo é consertado.",
+  "pub_date": "2026-12-01T10:47:42Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3NLbjZaQisra05Ha0h5cllwMWhhWWU1dTY0bEh6MTUyb3J5VGtmMk5JMzJCR3Q2cDFRWGRDVkI1Vi9HaVpzQ2dmdE1jNG8rcnd1WE5kZVQzMFh5S0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTEzNTUyCWZpbGU6TVBMXzAuOC4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjguMwovSDc3bFpGTXNrYkcyUUtKbGUvb0NqRTZ6MGxIT0pJSEkrSVpZemRYc3VFRGRpSnhSM2MwQnNzWWVHNHhpdE9XUC85OTJlVzZKZXhRWkRKR0VCRHVEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.8.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2pod3kweCs5RmhWMk9BcElXSWx2RUsxbjU1SEI4RUdKOEdFQzdCeXp4TVBXTnVXSE1wS2xuWGYvN3FUK3Vhb1ZjeFBvSEZSNC9xd2VPMCtUUTNNK0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTIyMDYyCWZpbGU6TVBMXzAuOC40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjguNAp6eDJsWisrU3lRUHFQeTFTdmw2Yk80cXZEMTBScWhZMEtFUHhIU2VCQWJ6Rk9mbmtBa0xHMzFyL1U5VndRNVZHUzZJd09vRUF6L2J6d0s4blovNUVEZz09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.8.4_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3NLbjZaQisra05Ha0h5cllwMWhhWWU1dTY0bEh6MTUyb3J5VGtmMk5JMzJCR3Q2cDFRWGRDVkI1Vi9HaVpzQ2dmdE1jNG8rcnd1WE5kZVQzMFh5S0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTEzNTUyCWZpbGU6TVBMXzAuOC4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjguMwovSDc3bFpGTXNrYkcyUUtKbGUvb0NqRTZ6MGxIT0pJSEkrSVpZemRYc3VFRGRpSnhSM2MwQnNzWWVHNHhpdE9XUC85OTJlVzZKZXhRWkRKR0VCRHVEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.8.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2pod3kweCs5RmhWMk9BcElXSWx2RUsxbjU1SEI4RUdKOEdFQzdCeXp4TVBXTnVXSE1wS2xuWGYvN3FUK3Vhb1ZjeFBvSEZSNC9xd2VPMCtUUTNNK0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTIyMDYyCWZpbGU6TVBMXzAuOC40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjguNAp6eDJsWisrU3lRUHFQeTFTdmw2Yk80cXZEMTBScWhZMEtFUHhIU2VCQWJ6Rk9mbmtBa0xHMzFyL1U5VndRNVZHUzZJd09vRUF6L2J6d0s4blovNUVEZz09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.8.4_x64-setup.exe"
     }
   }
 }
