@@ -1,15 +1,15 @@
 {
-  "version": "0.8.1",
-  "notes": "Ajustes dos Jogos prontos: o campo Quantos jogos ficou só com − e + (sem as setinhas), e o \"Completar com o MPL\" do Desenhar meu jogo passa a contar no limite de pedidos por dia do plano grátis.",
-  "pub_date": "2026-11-30T09:57:30Z",
+  "version": "0.8.2",
+  "notes": "🎟 Conferência das apostas: o aviso que aparece quando a base ganha um concurso novo não fica mais escondido atrás do cartão do passeio guiado. E em Diário de bordo › Minhas apostas há o botão \"Conferir agora\", que confere de novo e mostra o resumo do último concurso.",
+  "pub_date": "2026-12-01T01:39:53Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3NOQlVHT0hBTGoxZXV0SHloajdSbkp6SlJmQ3M3NzJWV0tMWkJEN0pGUnVFK0tQSkJ0SVRuMnNybmo3QlhzOGpRUVZYUlhMZmdKbi9mQU55bXVIVVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDMyNjUwCWZpbGU6TVBMXzAuOC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjguMQpSbUQ2RFFneEVTQ3cxSUhkejAzdE1yZGNHY0tBUlQybUZIS2hERzNnalNPZkZGTDlVdHhFVWdZc2kvdHMva0l1bnBXTWNya1hPdGpOeTNjMnpwMTBDQT09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.8.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3FGdS9hWW9ZRVpNT3IvS21CZEsvS0NYRkdnazkyZ045Y2p1WDdZKy9iR2l1MUpuUFA3ZVFLQ3doTktLK0dSbDNRRE9Pc0V0ZmZDNnNFam1CeFJYYUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDg5MTkzCWZpbGU6TVBMXzAuOC4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjguMgoybGxWaGtIQzVnbW5CVER0ZkFOTHUzZHNNbDJBU2dQUHR6RWovUmNnZlNzd05EdmliM3cwRmZ0c1pvdHJyVHdVaU5kL0NkWmk5VDdCdzI4b3ZyemREdz09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.8.2_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3NOQlVHT0hBTGoxZXV0SHloajdSbkp6SlJmQ3M3NzJWV0tMWkJEN0pGUnVFK0tQSkJ0SVRuMnNybmo3QlhzOGpRUVZYUlhMZmdKbi9mQU55bXVIVVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDMyNjUwCWZpbGU6TVBMXzAuOC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjguMQpSbUQ2RFFneEVTQ3cxSUhkejAzdE1yZGNHY0tBUlQybUZIS2hERzNnalNPZkZGTDlVdHhFVWdZc2kvdHMva0l1bnBXTWNya1hPdGpOeTNjMnpwMTBDQT09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.8.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3FGdS9hWW9ZRVpNT3IvS21CZEsvS0NYRkdnazkyZ045Y2p1WDdZKy9iR2l1MUpuUFA3ZVFLQ3doTktLK0dSbDNRRE9Pc0V0ZmZDNnNFam1CeFJYYUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDg5MTkzCWZpbGU6TVBMXzAuOC4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjguMgoybGxWaGtIQzVnbW5CVER0ZkFOTHUzZHNNbDJBU2dQUHR6RWovUmNnZlNzd05EdmliM3cwRmZ0c1pvdHJyVHdVaU5kL0NkWmk5VDdCdzI4b3ZyemREdz09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.8.2_x64-setup.exe"
     }
   }
 }
