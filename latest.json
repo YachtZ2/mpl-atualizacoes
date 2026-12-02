@@ -1,15 +1,15 @@
 {
-  "version": "0.8.4",
-  "notes": "🎟 Conferência das apostas corrigida: ao trocar de modalidade (pela roleta ou pelo TROCAR), o MPL podia conferir as apostas com os sorteios da modalidade anterior (ex.: Lotofácil conferida com a Quina). Agora isso não acontece, e as conferências que ficaram erradas são refeitas sozinhas com o sorteio certo. Nenhuma aposta é apagada.\n💰 Prêmios corrigidos: os prêmios com centavos que vinham do espelho (Atualização rápida e primeira vez) apareciam 10 ou 100 vezes maiores (ex.: Super Sete). A leitura foi corrigida e, com internet, o MPL conserta uma vez, em cada modalidade, só os valores que vieram errados. Um 💡 avisa quando algo é consertado.",
-  "pub_date": "2026-12-01T10:47:42Z",
+  "version": "0.9.0",
+  "notes": "🎲 Montar jogos de cara nova (parte 1): uma trilha mostra as 4 etapas (Gerar → Poda → Ranking → Exportar) com os números de cada uma.\n⚙ Gerar: as dezenas de origem do radar em bolinhas, − e + para o tamanho do jogo, quantas combinações vão sair e a máquina do MPL girando enquanto gera.\n✂ Poda: os filtros numa tabela só, cada um com quanto corta sozinho; o que sobra aparece na hora (prévia); regras por linha e por coluna direto no volante; clique numa dezena para torná-la obrigatória.\n💰 Custo do filtro em cada linha: compara os jogos que teriam acertado no passado com jogos ao acaso, com amostra e veredito.\n💾 Receitas: salve os filtros da poda com um nome e use de novo depois.\nRanking e Exportar ganham a cara nova na 0.9.1.",
+  "pub_date": "2026-12-02T08:46:53Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2pod3kweCs5RmhWMk9BcElXSWx2RUsxbjU1SEI4RUdKOEdFQzdCeXp4TVBXTnVXSE1wS2xuWGYvN3FUK3Vhb1ZjeFBvSEZSNC9xd2VPMCtUUTNNK0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTIyMDYyCWZpbGU6TVBMXzAuOC40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjguNAp6eDJsWisrU3lRUHFQeTFTdmw2Yk80cXZEMTBScWhZMEtFUHhIU2VCQWJ6Rk9mbmtBa0xHMzFyL1U5VndRNVZHUzZJd09vRUF6L2J6d0s4blovNUVEZz09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.8.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb28wY00zY1NZSCtnZHJyaXNRN2E2YUwrMWUwSWlXOXZWUjVQcUY2THlVaDhZRW1YcjVkbXl4dkp6NUNPaHhjYXlXL2tWb3FLamdTSGs0a1MxN3d6cWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjAxMjEzCWZpbGU6TVBMXzAuOS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuMApSZWJvcE05ZW0zL0dUVmRmbUtJekJMS29jelpJRCtIR0tGUjVYcGw0d0syT0dhMm96ZmdYMlFaV3ZUeU5QeHNONlhnelIvTUNWRDg4QUdPdmUyTGtBQT09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.9.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2pod3kweCs5RmhWMk9BcElXSWx2RUsxbjU1SEI4RUdKOEdFQzdCeXp4TVBXTnVXSE1wS2xuWGYvN3FUK3Vhb1ZjeFBvSEZSNC9xd2VPMCtUUTNNK0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTIyMDYyCWZpbGU6TVBMXzAuOC40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjguNAp6eDJsWisrU3lRUHFQeTFTdmw2Yk80cXZEMTBScWhZMEtFUHhIU2VCQWJ6Rk9mbmtBa0xHMzFyL1U5VndRNVZHUzZJd09vRUF6L2J6d0s4blovNUVEZz09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.8.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb28wY00zY1NZSCtnZHJyaXNRN2E2YUwrMWUwSWlXOXZWUjVQcUY2THlVaDhZRW1YcjVkbXl4dkp6NUNPaHhjYXlXL2tWb3FLamdTSGs0a1MxN3d6cWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjAxMjEzCWZpbGU6TVBMXzAuOS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuMApSZWJvcE05ZW0zL0dUVmRmbUtJekJMS29jelpJRCtIR0tGUjVYcGw0d0syT0dhMm96ZmdYMlFaV3ZUeU5QeHNONlhnelIvTUNWRDg4QUdPdmUyTGtBQT09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.9.0_x64-setup.exe"
     }
   }
 }
