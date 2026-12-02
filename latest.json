@@ -1,15 +1,15 @@
 {
-  "version": "0.9.2",
-  "notes": "🔧 Troca de modalidade mais limpa: ao trocar, o radar, os jogos, o ranking e os demais resultados calculados com a modalidade anterior são apagados na hora. Antes, no Super Sete, o painel e o \"exportar radar reduzido\" ainda mostravam o radar da modalidade de onde você veio.",
-  "pub_date": "2026-12-02T14:35:31Z",
+  "version": "0.9.3",
+  "notes": "🪞 Espelho da Lotomania nos Jogos prontos: com \"Contar o espelho\" ligado, a quantidade pedida já inclui a aposta espelho. Pedir 10 apostas gera 5 jogos + 5 espelhos, e o custo e o orçamento contam as 10. Nenhum jogo fica parecido demais com o espelho de outro.\n🖨 No Impressor vão só os 5 volantes, com \"Aposta espelho\" já marcada e o custo das 10 apostas. Se você desmarcar (ou marcar) o espelho na hora de imprimir, o MPL pergunta se acerta a aposta registrada.\n🎟 A conferência soma o jogo e o espelho, inclusive os prêmios de 0 acertos, também no conferidor do celular.",
+  "pub_date": "2026-12-02T22:30:06Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2h3eXZIaHYrZnN1eS9xUm5qMTBsc0VsQUNUUU44aHZJeHhUSzBpbmxyRVFRY2tDd0x4Q0J2bWFDM0Q4SGNCQUpsa2dkaHMwWEZLWUk3L2dRWXlSRkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjIyMTMwCWZpbGU6TVBMXzAuOS4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuMgoyUEg1NTFkVlhuOWtleXZxeU1vQ1J2cTZrS2hEQ3VpaHRJazJwNHk2d0RRQzc3c1A1RWloZDZHOVo4NjQvUnBOdlFtWVE5SG40dGxTZWU5aGRhcEhEdz09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.9.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb255bk0zZ0l3M1d5aE9hRHArUnFaUGJCN3dKNHNnYnlxTVdtL3VEZEF5d3FQU0pXdlVvZlkwd21nNkwyYU5EeTcrei8wVTVNUi9MQWl3VlFMV2swZndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjUwNjA2CWZpbGU6TVBMXzAuOS4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuMwpYdjYrV0pYa1dFejN4ak9HdUZuOXhMSzBGbUhRZUpIa01FanVVT1BBVmZUNUNqYm5zUXRkQ1ZheE1JZ3JVNWVaSURwMnkrdHVWc3hYZHFUZHgyaWFEUT09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.9.3_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2h3eXZIaHYrZnN1eS9xUm5qMTBsc0VsQUNUUU44aHZJeHhUSzBpbmxyRVFRY2tDd0x4Q0J2bWFDM0Q4SGNCQUpsa2dkaHMwWEZLWUk3L2dRWXlSRkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjIyMTMwCWZpbGU6TVBMXzAuOS4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuMgoyUEg1NTFkVlhuOWtleXZxeU1vQ1J2cTZrS2hEQ3VpaHRJazJwNHk2d0RRQzc3c1A1RWloZDZHOVo4NjQvUnBOdlFtWVE5SG40dGxTZWU5aGRhcEhEdz09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.9.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb255bk0zZ0l3M1d5aE9hRHArUnFaUGJCN3dKNHNnYnlxTVdtL3VEZEF5d3FQU0pXdlVvZlkwd21nNkwyYU5EeTcrei8wVTVNUi9MQWl3VlFMV2swZndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjUwNjA2CWZpbGU6TVBMXzAuOS4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuMwpYdjYrV0pYa1dFejN4ak9HdUZuOXhMSzBGbUhRZUpIa01FanVVT1BBVmZUNUNqYm5zUXRkQ1ZheE1JZ3JVNWVaSURwMnkrdHVWc3hYZHFUZHgyaWFEUT09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.9.3_x64-setup.exe"
     }
   }
 }
