@@ -1,15 +1,15 @@
 {
-  "version": "0.9.0",
-  "notes": "🎲 Montar jogos de cara nova (parte 1): uma trilha mostra as 4 etapas (Gerar → Poda → Ranking → Exportar) com os números de cada uma.\n⚙ Gerar: as dezenas de origem do radar em bolinhas, − e + para o tamanho do jogo, quantas combinações vão sair e a máquina do MPL girando enquanto gera.\n✂ Poda: os filtros numa tabela só, cada um com quanto corta sozinho; o que sobra aparece na hora (prévia); regras por linha e por coluna direto no volante; clique numa dezena para torná-la obrigatória.\n💰 Custo do filtro em cada linha: compara os jogos que teriam acertado no passado com jogos ao acaso, com amostra e veredito.\n💾 Receitas: salve os filtros da poda com um nome e use de novo depois.\nRanking e Exportar ganham a cara nova na 0.9.1.",
-  "pub_date": "2026-12-02T08:46:53Z",
+  "version": "0.9.1",
+  "notes": "📊 Ranking de cara nova: pódio dos 3 primeiros, tabela em partes, \"levar\" em cada jogo e \"Levar os N melhores\", registrar como aposta (o MPL pergunta antes de registrar os mesmos jogos de novo) e o BTJ com os levados.\n📦 Exportar de cara nova: quantos jogos, dezenas, custo e o nome do arquivo; .txt, .csv, Diário de bordo, Impressor e Modo cópia com os jogos levados.\n📑 Relatório completo em PDF: como foi gerado, os filtros da poda, os custos medidos, o ranking e os jogos levados.\n🔧 Ajuste pedido: ao trocar de modalidade, o Ranking e o Exportar não mostram mais os jogos da modalidade anterior.",
+  "pub_date": "2026-12-02T10:33:11Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb28wY00zY1NZSCtnZHJyaXNRN2E2YUwrMWUwSWlXOXZWUjVQcUY2THlVaDhZRW1YcjVkbXl4dkp6NUNPaHhjYXlXL2tWb3FLamdTSGs0a1MxN3d6cWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjAxMjEzCWZpbGU6TVBMXzAuOS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuMApSZWJvcE05ZW0zL0dUVmRmbUtJekJMS29jelpJRCtIR0tGUjVYcGw0d0syT0dhMm96ZmdYMlFaV3ZUeU5QeHNONlhnelIvTUNWRDg4QUdPdmUyTGtBQT09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.9.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3M3aVVNdHBMQjIyQmtNdGp4SndiVkpLRk4rOUtEc0tZOFo0YldQanAyVFpuR2RPM3ZWaXBUWGJvamc0TU9TMGZvZDU5ZFkwcThzZUM4VXZLNnlobUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjA3NTkwCWZpbGU6TVBMXzAuOS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuMQovaytPdlJBY21XY0VQa1AyN2RMQlUrK1VGZlQvM3JLeGZsQlh3WTgrcmtWdzB2Q0VReGwwd3U4QzFkUlBlU0JWYzJCS2NWWWo1MXdjMGYrZUk1VjNDUT09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.9.1_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb28wY00zY1NZSCtnZHJyaXNRN2E2YUwrMWUwSWlXOXZWUjVQcUY2THlVaDhZRW1YcjVkbXl4dkp6NUNPaHhjYXlXL2tWb3FLamdTSGs0a1MxN3d6cWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjAxMjEzCWZpbGU6TVBMXzAuOS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuMApSZWJvcE05ZW0zL0dUVmRmbUtJekJMS29jelpJRCtIR0tGUjVYcGw0d0syT0dhMm96ZmdYMlFaV3ZUeU5QeHNONlhnelIvTUNWRDg4QUdPdmUyTGtBQT09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.9.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3M3aVVNdHBMQjIyQmtNdGp4SndiVkpLRk4rOUtEc0tZOFo0YldQanAyVFpuR2RPM3ZWaXBUWGJvamc0TU9TMGZvZDU5ZFkwcThzZUM4VXZLNnlobUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjA3NTkwCWZpbGU6TVBMXzAuOS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuMQovaytPdlJBY21XY0VQa1AyN2RMQlUrK1VGZlQvM3JLeGZsQlh3WTgrcmtWdzB2Q0VReGwwd3U4QzFkUlBlU0JWYzJCS2NWWWo1MXdjMGYrZUk1VjNDUT09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.9.1_x64-setup.exe"
     }
   }
 }
