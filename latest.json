@@ -1,15 +1,15 @@
 {
-  "version": "0.9.3",
-  "notes": "🪞 Espelho da Lotomania nos Jogos prontos: com \"Contar o espelho\" ligado, a quantidade pedida já inclui a aposta espelho. Pedir 10 apostas gera 5 jogos + 5 espelhos, e o custo e o orçamento contam as 10. Nenhum jogo fica parecido demais com o espelho de outro.\n🖨 No Impressor vão só os 5 volantes, com \"Aposta espelho\" já marcada e o custo das 10 apostas. Se você desmarcar (ou marcar) o espelho na hora de imprimir, o MPL pergunta se acerta a aposta registrada.\n🎟 A conferência soma o jogo e o espelho, inclusive os prêmios de 0 acertos, também no conferidor do celular.",
-  "pub_date": "2026-12-02T22:30:06Z",
+  "version": "0.9.4",
+  "notes": "💰 Lotomania com o preço certo: R$ 3,00 por aposta (estava R$ 3,50). Com o espelho, 5 volantes = 10 apostas = R$ 30,00. Os preços das outras modalidades foram conferidos e continuam iguais.\n⚙ Novo campo \"Preço da aposta simples\" em Roleta › Ajustar a modalidade (avançado): se a Caixa reajustar, você acerta ali e vale em todas as telas. \"Voltar ao preço do MPL\" desfaz o ajuste. As apostas já registradas guardam o custo da época.",
+  "pub_date": "2026-12-03T08:18:12Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb255bk0zZ0l3M1d5aE9hRHArUnFaUGJCN3dKNHNnYnlxTVdtL3VEZEF5d3FQU0pXdlVvZlkwd21nNkwyYU5EeTcrei8wVTVNUi9MQWl3VlFMV2swZndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjUwNjA2CWZpbGU6TVBMXzAuOS4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuMwpYdjYrV0pYa1dFejN4ak9HdUZuOXhMSzBGbUhRZUpIa01FanVVT1BBVmZUNUNqYm5zUXRkQ1ZheE1JZ3JVNWVaSURwMnkrdHVWc3hYZHFUZHgyaWFEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.9.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3JvRENtVzlQcEExckhOcDJYQVFwTWM0K2h5bUl2SFV3elhKR1RpemU2ZmxNdSt5eTdFdUdaSGpINFlHUE9EcnJTSUhneGFhTUNMVVAwejYrdVo4VHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjg1ODkxCWZpbGU6TVBMXzAuOS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuNApBaThwRGM5cU5FSmdJdkZlVm8wT00wQlB2WWxWL2g2V3JtWlo1am0rbXUrL0dJNGNySW5IbUJRZGFwZ0doRk9qK3VNclBIOEQ2VmpEWU9Td3BHSVBDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.9.4_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb255bk0zZ0l3M1d5aE9hRHArUnFaUGJCN3dKNHNnYnlxTVdtL3VEZEF5d3FQU0pXdlVvZlkwd21nNkwyYU5EeTcrei8wVTVNUi9MQWl3VlFMV2swZndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjUwNjA2CWZpbGU6TVBMXzAuOS4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuMwpYdjYrV0pYa1dFejN4ak9HdUZuOXhMSzBGbUhRZUpIa01FanVVT1BBVmZUNUNqYm5zUXRkQ1ZheE1JZ3JVNWVaSURwMnkrdHVWc3hYZHFUZHgyaWFEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.9.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3JvRENtVzlQcEExckhOcDJYQVFwTWM0K2h5bUl2SFV3elhKR1RpemU2ZmxNdSt5eTdFdUdaSGpINFlHUE9EcnJTSUhneGFhTUNMVVAwejYrdVo4VHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjg1ODkxCWZpbGU6TVBMXzAuOS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuNApBaThwRGM5cU5FSmdJdkZlVm8wT00wQlB2WWxWL2g2V3JtWlo1am0rbXUrL0dJNGNySW5IbUJRZGFwZ0doRk9qK3VNclBIOEQ2VmpEWU9Td3BHSVBDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.9.4_x64-setup.exe"
     }
   }
 }
