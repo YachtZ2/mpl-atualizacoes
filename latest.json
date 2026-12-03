@@ -1,15 +1,15 @@
 {
-  "version": "0.9.6",
-  "notes": "🪞 Espelho da Lotomania também no Montar jogos: no Ranking e no Exportar, ligue \"Contar o espelho\". Levar 10 marca os 5 melhores jogos (5 + 5 espelhos); o custo, o registro, o Impressor (só 5 volantes, espelho marcado), o .txt, a planilha, o Modo cópia e o relatório já contam o espelho.\n🛡 Botão \"Cercar\" nos Jogos prontos (desligado por padrão): escolhe os jogos para espalhar o prêmio por mais resultados possíveis. A 💡 mostra o que medimos: diminui os dias de muitos prêmios juntos, mas não aumenta a chance de premiar. Com o espelho, os espelhos entram na conta.",
-  "pub_date": "2026-12-03T11:24:15Z",
+  "version": "0.10.0",
+  "notes": "🖨 O Impressor agora é uma tela do menu, sem a janela por cima: escolha o volante (comum ou especial, com o selo \"lido no terminal\"), os jogos e as opções, e veja a lista de volantes com o preço de cada um e o total.\n👁 Clique num volante para ver a prévia: como ele sai no papel, marca por marca.\n📏 Calibração à vista (X e Y) e o novo \"Ajustar com a régua\": imprima a folha da régua, meça e o MPL calcula o ajuste da sua impressora.\nO que sai no papel não mudou: a folha é a mesma do Impressor de antes. Volante oficial em branco, lista A4 e TXT ficam em \"Outras saídas\".",
+  "pub_date": "2026-12-03T13:27:54Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3VZZE1kcUsyWTZjSzRydENrOVBLa1BxQWN4U0R6VHRibGttVXZyYytwTXJ3Nmp6TVhSSEZETGd3WWZ6VTQwWndwQ3N5Q3ZFTlFIRVkzNFB5S24xakE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk3MDU1CWZpbGU6TVBMXzAuOS42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuNgprM1NtdnJmY2xXRDQ1Y0hyZVg3Z1crTTY2OE1EblRGdmNWblVGdUVtdnNSMUNkQVhuMEJ3Y2pKTHZBZFJ4cWtiem9JZ2dXNXdWM0plR0xvaFhQdWRCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.9.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2ltZWcrN2V2d1VEZmpBVUtzRjg1a3l5cU1wbktuVU5uZ3VRQ0RiVTNUeW83TEtFT2JOektKVzBDRHpGUFEyMWxqdjVKbkJjQTNzMDFnRkc1MFhBZ0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA0NDc0CWZpbGU6TVBMXzAuMTAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMC4wCkFTZjRYeEx0Z3VPVm4vQ0xJYVBmMWVwYndGK0l4VGk0UzhZYmE2SHpsN3RTcGZwK3k5Um5wK2kvNzAyMkdPV2poZU4zYlVvOXZJd29GSUVUOGFkdkRnPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.10.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3VZZE1kcUsyWTZjSzRydENrOVBLa1BxQWN4U0R6VHRibGttVXZyYytwTXJ3Nmp6TVhSSEZETGd3WWZ6VTQwWndwQ3N5Q3ZFTlFIRVkzNFB5S24xakE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk3MDU1CWZpbGU6TVBMXzAuOS42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuNgprM1NtdnJmY2xXRDQ1Y0hyZVg3Z1crTTY2OE1EblRGdmNWblVGdUVtdnNSMUNkQVhuMEJ3Y2pKTHZBZFJ4cWtiem9JZ2dXNXdWM0plR0xvaFhQdWRCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.9.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2ltZWcrN2V2d1VEZmpBVUtzRjg1a3l5cU1wbktuVU5uZ3VRQ0RiVTNUeW83TEtFT2JOektKVzBDRHpGUFEyMWxqdjVKbkJjQTNzMDFnRkc1MFhBZ0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA0NDc0CWZpbGU6TVBMXzAuMTAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMC4wCkFTZjRYeEx0Z3VPVm4vQ0xJYVBmMWVwYndGK0l4VGk0UzhZYmE2SHpsN3RTcGZwK3k5Um5wK2kvNzAyMkdPV2poZU4zYlVvOXZJd29GSUVUOGFkdkRnPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.10.0_x64-setup.exe"
     }
   }
 }
