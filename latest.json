@@ -1,15 +1,15 @@
 {
-  "version": "0.9.5",
-  "notes": "🛡 Modo Automático: se você trocar de modalidade enquanto ele gera, o resultado é descartado com aviso. Antes, os jogos iam para Meus jogos e para as apostas da modalidade nova.\n🧹 Ao trocar de modalidade, as abas Caixa, Teia, Radar e Backtest deixam de mostrar os números da anterior (\"Calcule de novo para esta modalidade\").\n🎯 Dezenas fixas, proibidas, preferenciais e a evitar agora são de cada modalidade: ficam guardadas e voltam quando você volta a ela. O formulário mostra as que estão valendo.\n🏆 O pódio do Ranking não dá mais erro com jogos sem nota (ex.: \"Conferir depois\" dos Jogos prontos).",
-  "pub_date": "2026-12-03T09:38:46Z",
+  "version": "0.9.6",
+  "notes": "🪞 Espelho da Lotomania também no Montar jogos: no Ranking e no Exportar, ligue \"Contar o espelho\". Levar 10 marca os 5 melhores jogos (5 + 5 espelhos); o custo, o registro, o Impressor (só 5 volantes, espelho marcado), o .txt, a planilha, o Modo cópia e o relatório já contam o espelho.\n🛡 Botão \"Cercar\" nos Jogos prontos (desligado por padrão): escolhe os jogos para espalhar o prêmio por mais resultados possíveis. A 💡 mostra o que medimos: diminui os dias de muitos prêmios juntos, mas não aumenta a chance de premiar. Com o espelho, os espelhos entram na conta.",
+  "pub_date": "2026-12-03T11:24:15Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3FZSjJpdlZFUnNPNFZnTUJZaE5ad2xMb28zOGwrU2ZXZHp4SXVPTWQ5Sjk0Mnh6MHFjSVBWcU9LY1pXU3cxTHVDamQvdW5LeG9hbC9HWW90SlhqNlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkwNzI2CWZpbGU6TVBMXzAuOS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuNQpzc2VNczdGVmFCeE5tOEZtSEwydmhFVmxiYW52WGRxVmFTaUo4a2hwR0R4T2d4MVkydlFWaGM2MlgrSVVxczFob3o3UHkwM0xCK05UckxvTjFraTdCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.9.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3VZZE1kcUsyWTZjSzRydENrOVBLa1BxQWN4U0R6VHRibGttVXZyYytwTXJ3Nmp6TVhSSEZETGd3WWZ6VTQwWndwQ3N5Q3ZFTlFIRVkzNFB5S24xakE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk3MDU1CWZpbGU6TVBMXzAuOS42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuNgprM1NtdnJmY2xXRDQ1Y0hyZVg3Z1crTTY2OE1EblRGdmNWblVGdUVtdnNSMUNkQVhuMEJ3Y2pKTHZBZFJ4cWtiem9JZ2dXNXdWM0plR0xvaFhQdWRCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.9.6_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3FZSjJpdlZFUnNPNFZnTUJZaE5ad2xMb28zOGwrU2ZXZHp4SXVPTWQ5Sjk0Mnh6MHFjSVBWcU9LY1pXU3cxTHVDamQvdW5LeG9hbC9HWW90SlhqNlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkwNzI2CWZpbGU6TVBMXzAuOS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuNQpzc2VNczdGVmFCeE5tOEZtSEwydmhFVmxiYW52WGRxVmFTaUo4a2hwR0R4T2d4MVkydlFWaGM2MlgrSVVxczFob3o3UHkwM0xCK05UckxvTjFraTdCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.9.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3VZZE1kcUsyWTZjSzRydENrOVBLa1BxQWN4U0R6VHRibGttVXZyYytwTXJ3Nmp6TVhSSEZETGd3WWZ6VTQwWndwQ3N5Q3ZFTlFIRVkzNFB5S24xakE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk3MDU1CWZpbGU6TVBMXzAuOS42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuNgprM1NtdnJmY2xXRDQ1Y0hyZVg3Z1crTTY2OE1EblRGdmNWblVGdUVtdnNSMUNkQVhuMEJ3Y2pKTHZBZFJ4cWtiem9JZ2dXNXdWM0plR0xvaFhQdWRCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.9.6_x64-setup.exe"
     }
   }
 }
