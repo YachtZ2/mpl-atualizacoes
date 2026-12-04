@@ -1,15 +1,15 @@
 {
-  "version": "0.12.1",
-  "notes": "🩺 Arquivos e validação (Base e concursos): o relatório da base em OK / AVISO, com \"Consertar pela CAIXA\" quando falta concurso no meio; os 30 mais recentes com as bolinhas.\n📥 Importar arrastando um .csv ou .json (ou colando o texto): o MPL mostra antes quantos são novos, quantos já estão na base e quantos têm erro, e só grava quando você confirma. Exportar em .csv e .json.\n🗑️ Apagar a base pede confirmação duas vezes.\n🔄 Atualizar: a situação da modalidade (a sua base, a CAIXA, quantos faltam), \"Atualizar (só os novos)\", \"Buscar o último\" e as diferenças com a CAIXA explicadas; o endereço da CAIXA fica no Avançado (só https), com \"Restaurar o padrão\".\n🎰 Modalidade: as 9 modalidades em cartões. Os dados de demonstração (fictícios) mostram um aviso e nunca são gravados por cima da sua base verdadeira.",
-  "pub_date": "2026-12-04T10:16:28Z",
+  "version": "0.12.2",
+  "notes": "🏅 \"Resultado chegou\" com as artes do desenho: o selo de cera PREMIADO (com faíscas) no prêmio máximo e o carimbo vermelho PREMIADO no prêmio menor; sem prêmio, só os fatos.\n📬 \"Base atualizada\" agora é uma janela no meio, com o visual novo: os concursos que chegaram, a Rota viva (a sua rota, o radar contra o acaso, o veredito e a sugestão de troca, com Usar / Manter) e o \"E agora?\" (Jogos prontos ou Trilha avançada). Ela abre depois da premiação, quando há apostas para conferir, ou sozinha, quando não há.",
+  "pub_date": "2026-12-04T11:33:13Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3BJMno5Nk5WUEJqekFwVnYvZzV5S1FlK2FXZzd4THE3T0FFMWVZd2NWZHMzMnhCS2g0Ukt3V2ZVNHhyTEo3S3RMRmxSUUJtMVZ2bmswMVdRbS9TSHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc5Mzg4CWZpbGU6TVBMXzAuMTIuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi4xCkJrQysrRUdEWC9XRS9GcGJES1RhSlJkcXhhY3dLcmQ4NytHdFVBQmVJRnp3QUFvbnc5SmpoMHZXYnJ5Uldrcy9rNmJva1BiUW5yTFhhZGFZWmdmUENRPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.12.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2o4VEFyaW54T0g3UnI4Mm9tWG91VkNOUzNORUgrTGdhVlZlRHJEaldXYjZBaEtsV2V6akp2SzJ0NEpOemhZWEVzUStWSmx4REh6UkVwYVNSdmNnUnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzgzOTkyCWZpbGU6TVBMXzAuMTIuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi4yCmtRdkI4Q1lWeityUFhYZXZsRWY2bEZRN3RvQ1cwb0I5aTZML1ZibjAzc1BJT1JhcGJEUFI2QVFpa1FFV1poVVN5RytodysrWWNXdE9zcnk2QWwwZkFRPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.12.2_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3BJMno5Nk5WUEJqekFwVnYvZzV5S1FlK2FXZzd4THE3T0FFMWVZd2NWZHMzMnhCS2g0Ukt3V2ZVNHhyTEo3S3RMRmxSUUJtMVZ2bmswMVdRbS9TSHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc5Mzg4CWZpbGU6TVBMXzAuMTIuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi4xCkJrQysrRUdEWC9XRS9GcGJES1RhSlJkcXhhY3dLcmQ4NytHdFVBQmVJRnp3QUFvbnc5SmpoMHZXYnJ5Uldrcy9rNmJva1BiUW5yTFhhZGFZWmdmUENRPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.12.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2o4VEFyaW54T0g3UnI4Mm9tWG91VkNOUzNORUgrTGdhVlZlRHJEaldXYjZBaEtsV2V6akp2SzJ0NEpOemhZWEVzUStWSmx4REh6UkVwYVNSdmNnUnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzgzOTkyCWZpbGU6TVBMXzAuMTIuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi4yCmtRdkI4Q1lWeityUFhYZXZsRWY2bEZRN3RvQ1cwb0I5aTZML1ZibjAzc1BJT1JhcGJEUFI2QVFpa1FFV1poVVN5RytodysrWWNXdE9zcnk2QWwwZkFRPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.12.2_x64-setup.exe"
     }
   }
 }
