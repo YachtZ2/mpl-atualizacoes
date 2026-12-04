@@ -1,15 +1,15 @@
 {
-  "version": "0.13.0",
-  "notes": "🔬 Análise com o visual novo (parte 1): Caixa estatística, Scores e Módulos e pesos.\n📦 Caixa estatística: o gráfico da JMCT com a mediana em dourado, 6 números em português, a janela do Radar Bruto (usar a mediana, confirmar) e o teste das janelas com a régua do acaso.\n🌡 Scores: o Clima térmico (o volante do frio ao quente; toque numa dezena para ver os 7 módulos dela) e a Tabela dos 7 scores + STF, que ordena por qualquer coluna.\n🎚 Módulos e pesos: um controle por módulo, o peso de verdade depois do ajuste para 100%, o que muda no RR, Voltar ao Oficial MPL e Comparar com o Oficial andando para frente.\n⚖ Veredito em cada tela, conferido andando para frente (cada concurso só com os anteriores), com a amostra e o desconto pelo número de testes. Os painéis de sempre ficam na gaveta Avançado.",
-  "pub_date": "2026-12-04T20:30:39Z",
+  "version": "0.13.1",
+  "notes": "🔬 Análise com o visual novo (parte 2): Teia, Ciclos e Estatísticas.\n🕸 Teia: as dezenas em círculo; toque numa e veja as 8 parceiras que mais saíram junto com ela, com o esperado e a faixa normal do acaso.\n🔄 Ciclos: o ciclo atual no volante (as que faltam em dourado), o histórico comparado com o acaso (conta exata), os faltantes, a rotação e cada ciclo.\n🛠 Conserto na Lotomania: o 00 passa a contar nos Ciclos (antes o ciclo nunca fechava quando a base guardava o 00 como 0) e nas Estatísticas (soma, moldura, linhas, colunas, Pareto e duques).\n📊 Estatísticas: um cartão por característica com a faixa de 90% e o último concurso, \"Usar na Poda\" com o custo do filtro, duques, trincas e Pareto contra o acaso, e a ordem de saída por posição.",
+  "pub_date": "2026-12-04T22:22:30Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3BKeXovZjMwcGV3SS90YXJPZkFmNGl6d2VZdDJYTHBtTUZmL2htMkhGRkZyKzNKai9vR1dUam5vRTJ1NDJNalBvZjJhWmxNWWsrdUlNR2RGSldRWkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE2MjM5CWZpbGU6TVBMXzAuMTMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4wCnp3NzkxU3VuNmk4ZXhzQ0FyVWNpbWVFaGRCWGMrbVFGc2FOYkcxQ3gzaXRWT1FObW9ISWEraU9mQlpheGV2eExJRVpoZWZTZEVGWGFLUmhHaTkwUUJRPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.13.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3JqVytVZFA2Z3picFFrZWptNmpzcjJhcjVseXRaayswWG5Nb3Jlc1ZENnEzbk1rODArWkhNL1FINUE4aVpGNlRFSVBvZklVZXNCSklDVllzY2h4amdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDIyOTUwCWZpbGU6TVBMXzAuMTMuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4xCnh0ZTZzUFRDcis1UXpuVGdQaXpXdHZKb3dXUDFaeWJpcmJsK25qekdwbExzN2JHY0UyZ2dJa0ZjYWR6bElQUzlyc1Voc2h6VkduOGJTdDFHZDNrR0F3PT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.13.1_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3BKeXovZjMwcGV3SS90YXJPZkFmNGl6d2VZdDJYTHBtTUZmL2htMkhGRkZyKzNKai9vR1dUam5vRTJ1NDJNalBvZjJhWmxNWWsrdUlNR2RGSldRWkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE2MjM5CWZpbGU6TVBMXzAuMTMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4wCnp3NzkxU3VuNmk4ZXhzQ0FyVWNpbWVFaGRCWGMrbVFGc2FOYkcxQ3gzaXRWT1FObW9ISWEraU9mQlpheGV2eExJRVpoZWZTZEVGWGFLUmhHaTkwUUJRPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.13.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3JqVytVZFA2Z3picFFrZWptNmpzcjJhcjVseXRaayswWG5Nb3Jlc1ZENnEzbk1rODArWkhNL1FINUE4aVpGNlRFSVBvZklVZXNCSklDVllzY2h4amdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDIyOTUwCWZpbGU6TVBMXzAuMTMuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4xCnh0ZTZzUFRDcis1UXpuVGdQaXpXdHZKb3dXUDFaeWJpcmJsK25qekdwbExzN2JHY0UyZ2dJa0ZjYWR6bElQUzlyc1Voc2h6VkduOGJTdDFHZDNrR0F3PT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.13.1_x64-setup.exe"
     }
   }
 }
