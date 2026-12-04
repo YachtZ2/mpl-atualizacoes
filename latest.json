@@ -1,15 +1,15 @@
 {
-  "version": "0.11.1",
-  "notes": "🎟 \"Resultado chegou\": quando o concurso novo entra e as suas apostas são conferidas, abre uma janela com as dezenas sorteadas, o que cada aposta fez e o saldo do mês. Na faixa principal, vêm os cuidados (guardar o bilhete, prazo de 90 dias, agência da CAIXA).\n🔔 Vigia de sorteios (desligado de fábrica, no Conferidor): das 20h30 às 23h30, a cada 10 minutos, pergunta à CAIXA se saiu o resultado; quando sai, busca, confere e avisa — também no canto do Windows, com o MPL minimizado.\n📡 Sem internet ou CAIXA lenta: uma faixa mostra se a sua base pode ter concurso novo, o que funciona sem internet e o botão \"Tentar de novo\".\n✅ Conferidor novo: arraste o arquivo, cole os jogos ou traga uma aposta do Diário; num concurso só, as dezenas em bolinhas e os acertos marcados em cada jogo.",
-  "pub_date": "2026-12-03T21:10:27Z",
+  "version": "0.12.0",
+  "notes": "📜 Resumo da modalidade novo (Base e concursos): o volante dinâmico do concurso, com as setas para andar pelos concursos e um pontinho dourado nas dezenas que repetiram; a premiação por faixa; soma, pares e ímpares, sequências, repetidas e o ciclo, contados só até o concurso mostrado.\n🍀 Acessório (Dia de Sorte, Timemania, +Milionária): quantas vezes o mês, o time ou os trevos saíram, contra o normal do acaso, com o veredito (já com o desconto pelo número de opções).\n📚 As 9 bases: quais estão em dia com a CAIXA, e \"Atualizar todas\" de uma vez.\n🗺️ Papiro (o mapa da base): escolha o papiro inteiro, um pedaço (arrastando as bordas) ou os últimos N concursos para as contas.\n🔧 Consertos: a linha de corte da folha de leitura anda junto com o ajuste X/Y; a pergunta antes de imprimir mostra o custo só dos volantes que vão sair (e em dobro com a aposta espelho); os trevos dos Jogos prontos chegam certos ao Impressor; a Lotomania mostra 00 na tabela do Conferidor.",
+  "pub_date": "2026-12-04T01:39:41Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3JMaTdtQVFjdW9zbjRFVUVOTGNNNG9COHpKNldWYUNZTnBMQU9jWEhyZGN3TE1JTkhzSTFWTzNCZE9hTGM5SThIMEY3bVJtRVY3elJoUUNCa09IZ0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzMyMjI3CWZpbGU6TVBMXzAuMTEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMS4xCmFJV1h5MUpMLzdDdjNaR2N6VVVJb2cwaUp2Ylc4bm9hWUxWM0pVMEg4bG1PdXRoenNNalVzTU9xbVhrQlE0Mm9CTXdyU0tCZlVHL3paTHpFcHZudURnPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.11.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3ZvM3FGcnY1ZzEzOHorQ3U1VllzV1ZjaENCQzl2aHN0WlZWcXc1ZVgwK3JJMWplVTdGbmZueVFDUGd3WHA3Nk8zaGJ1UnVKNm5WdVFoSjBmck5Rc1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzQ4MzgxCWZpbGU6TVBMXzAuMTIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi4wCjM0ZG0rcmNVckIzYUpscDdRMWE5N1U0YzFodmhHTEUzOVk3MTdJbXpTWWxlVm56cEhpOUNvaG82RUFxLzhLY0xnRjdGSWcvNC82SU9BQ0s0VkJnOEJ3PT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.12.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3JMaTdtQVFjdW9zbjRFVUVOTGNNNG9COHpKNldWYUNZTnBMQU9jWEhyZGN3TE1JTkhzSTFWTzNCZE9hTGM5SThIMEY3bVJtRVY3elJoUUNCa09IZ0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzMyMjI3CWZpbGU6TVBMXzAuMTEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMS4xCmFJV1h5MUpMLzdDdjNaR2N6VVVJb2cwaUp2Ylc4bm9hWUxWM0pVMEg4bG1PdXRoenNNalVzTU9xbVhrQlE0Mm9CTXdyU0tCZlVHL3paTHpFcHZudURnPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.11.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3ZvM3FGcnY1ZzEzOHorQ3U1VllzV1ZjaENCQzl2aHN0WlZWcXc1ZVgwK3JJMWplVTdGbmZueVFDUGd3WHA3Nk8zaGJ1UnVKNm5WdVFoSjBmck5Rc1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzQ4MzgxCWZpbGU6TVBMXzAuMTIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi4wCjM0ZG0rcmNVckIzYUpscDdRMWE5N1U0YzFodmhHTEUzOVk3MTdJbXpTWWxlVm56cEhpOUNvaG82RUFxLzhLY0xnRjdGSWcvNC82SU9BQ0s0VkJnOEJ3PT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.12.0_x64-setup.exe"
     }
   }
 }
