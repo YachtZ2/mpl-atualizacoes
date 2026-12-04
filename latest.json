@@ -1,15 +1,15 @@
 {
-  "version": "0.12.2",
-  "notes": "🏅 \"Resultado chegou\" com as artes do desenho: o selo de cera PREMIADO (com faíscas) no prêmio máximo e o carimbo vermelho PREMIADO no prêmio menor; sem prêmio, só os fatos.\n📬 \"Base atualizada\" agora é uma janela no meio, com o visual novo: os concursos que chegaram, a Rota viva (a sua rota, o radar contra o acaso, o veredito e a sugestão de troca, com Usar / Manter) e o \"E agora?\" (Jogos prontos ou Trilha avançada). Ela abre depois da premiação, quando há apostas para conferir, ou sozinha, quando não há.",
-  "pub_date": "2026-12-04T11:33:13Z",
+  "version": "0.13.0",
+  "notes": "🔬 Análise com o visual novo (parte 1): Caixa estatística, Scores e Módulos e pesos.\n📦 Caixa estatística: o gráfico da JMCT com a mediana em dourado, 6 números em português, a janela do Radar Bruto (usar a mediana, confirmar) e o teste das janelas com a régua do acaso.\n🌡 Scores: o Clima térmico (o volante do frio ao quente; toque numa dezena para ver os 7 módulos dela) e a Tabela dos 7 scores + STF, que ordena por qualquer coluna.\n🎚 Módulos e pesos: um controle por módulo, o peso de verdade depois do ajuste para 100%, o que muda no RR, Voltar ao Oficial MPL e Comparar com o Oficial andando para frente.\n⚖ Veredito em cada tela, conferido andando para frente (cada concurso só com os anteriores), com a amostra e o desconto pelo número de testes. Os painéis de sempre ficam na gaveta Avançado.",
+  "pub_date": "2026-12-04T20:30:39Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2o4VEFyaW54T0g3UnI4Mm9tWG91VkNOUzNORUgrTGdhVlZlRHJEaldXYjZBaEtsV2V6akp2SzJ0NEpOemhZWEVzUStWSmx4REh6UkVwYVNSdmNnUnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzgzOTkyCWZpbGU6TVBMXzAuMTIuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi4yCmtRdkI4Q1lWeityUFhYZXZsRWY2bEZRN3RvQ1cwb0I5aTZML1ZibjAzc1BJT1JhcGJEUFI2QVFpa1FFV1poVVN5RytodysrWWNXdE9zcnk2QWwwZkFRPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.12.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3BKeXovZjMwcGV3SS90YXJPZkFmNGl6d2VZdDJYTHBtTUZmL2htMkhGRkZyKzNKai9vR1dUam5vRTJ1NDJNalBvZjJhWmxNWWsrdUlNR2RGSldRWkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE2MjM5CWZpbGU6TVBMXzAuMTMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4wCnp3NzkxU3VuNmk4ZXhzQ0FyVWNpbWVFaGRCWGMrbVFGc2FOYkcxQ3gzaXRWT1FObW9ISWEraU9mQlpheGV2eExJRVpoZWZTZEVGWGFLUmhHaTkwUUJRPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.13.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2o4VEFyaW54T0g3UnI4Mm9tWG91VkNOUzNORUgrTGdhVlZlRHJEaldXYjZBaEtsV2V6akp2SzJ0NEpOemhZWEVzUStWSmx4REh6UkVwYVNSdmNnUnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzgzOTkyCWZpbGU6TVBMXzAuMTIuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi4yCmtRdkI4Q1lWeityUFhYZXZsRWY2bEZRN3RvQ1cwb0I5aTZML1ZibjAzc1BJT1JhcGJEUFI2QVFpa1FFV1poVVN5RytodysrWWNXdE9zcnk2QWwwZkFRPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.12.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3BKeXovZjMwcGV3SS90YXJPZkFmNGl6d2VZdDJYTHBtTUZmL2htMkhGRkZyKzNKai9vR1dUam5vRTJ1NDJNalBvZjJhWmxNWWsrdUlNR2RGSldRWkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE2MjM5CWZpbGU6TVBMXzAuMTMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4wCnp3NzkxU3VuNmk4ZXhzQ0FyVWNpbWVFaGRCWGMrbVFGc2FOYkcxQ3gzaXRWT1FObW9ISWEraU9mQlpheGV2eExJRVpoZWZTZEVGWGFLUmhHaTkwUUJRPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.13.0_x64-setup.exe"
     }
   }
 }
