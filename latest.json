@@ -1,15 +1,15 @@
 {
-  "version": "0.13.3",
-  "notes": "🔬 Análise com o visual novo (parte 3): Ficha 720 e a Ficha da dezena.\n📜 Ficha por dezena: o mapa (completo, parcial ou últimos N) com o aviso de ciclo pela metade, o volante com as que faltam no ciclo, e a ficha de cada dezena por família de situações, com o normal e o veredito. As situações com poucos casos ficam guardadas numa gaveta.\n🎯 Próximo concurso: o termômetro (\"o % se confirma?\", conferido andando para frente) e o ranking das dezenas com o % e o conferido.\n🔍 Ficha 360° da dezena: toque numa dezena (nos Scores, na Teia, na Ficha 720) e abre por cima: atraso, maior atraso, vezes na janela, clima, vizinhas, os últimos 60 concursos e o % medido.",
-  "pub_date": "2026-12-05T10:56:13Z",
+  "version": "0.13.4",
+  "notes": "🛠 Base e concursos: depois do \"Atualizar todas\", a linha das 9 bases já mostra todas em dia (a cópia da base na pasta MPL-dados é gravada na hora, antes de trocar de modalidade; uma cópia que tenha ficado atrasada é acertada sozinha ao abrir o MPL).\n🔄 Resumo: o cartão do Ciclo diz quais dezenas faltam (até 20) e tem o caminho \"ver no volante\" para Análise › Ciclos.",
+  "pub_date": "2026-12-05T12:16:50Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2x3ZEkzdkhHL2pOdE9MMXdqd2g3REhMZEdHb1pUNHpVcHAxNS9BMCtLQlR0SjVXbVNBTW1oN1E5aEFnMm8wMmtnQ280b3MvNEthTC92NzB1ZVY1V2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDY4MTczCWZpbGU6TVBMXzAuMTMuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4zClVua1lCa2dMMHFZYjJtWmVEN1BjTExFbVZqbVg0ZVQvZ1dUcENyd1JBQUtlRzZsZGFWeXpEc2U0K29qZkM2dGljZlJuelJYN1d6VWFPS3VLdDRXakRRPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.13.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3NsblI4ZWxlVkhLUmpTTWZ1TCtndDVPMm1URzFpME1oNGZETzhWazZjejE0SlFKRWE4dDRPRmtqbTBsWXJiMVVqa3NydGRvV0xpLzQ3WVFwb01rZXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDczMDEwCWZpbGU6TVBMXzAuMTMuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy40ClU2V2lXWWVEUlhMSG1NMHZvclhJeTBrWStLY2lrWVNqY014THpGU0ZQbmIxY0NmcTlaajdFNmJsdG51aU4rQ3pFaWM1d2MyOHB5Tm44bnZkUnhVQkFRPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.13.4_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2x3ZEkzdkhHL2pOdE9MMXdqd2g3REhMZEdHb1pUNHpVcHAxNS9BMCtLQlR0SjVXbVNBTW1oN1E5aEFnMm8wMmtnQ280b3MvNEthTC92NzB1ZVY1V2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDY4MTczCWZpbGU6TVBMXzAuMTMuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4zClVua1lCa2dMMHFZYjJtWmVEN1BjTExFbVZqbVg0ZVQvZ1dUcENyd1JBQUtlRzZsZGFWeXpEc2U0K29qZkM2dGljZlJuelJYN1d6VWFPS3VLdDRXakRRPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.13.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3NsblI4ZWxlVkhLUmpTTWZ1TCtndDVPMm1URzFpME1oNGZETzhWazZjejE0SlFKRWE4dDRPRmtqbTBsWXJiMVVqa3NydGRvV0xpLzQ3WVFwb01rZXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDczMDEwCWZpbGU6TVBMXzAuMTMuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy40ClU2V2lXWWVEUlhMSG1NMHZvclhJeTBrWStLY2lrWVNqY014THpGU0ZQbmIxY0NmcTlaajdFNmJsdG51aU4rQ3pFaWM1d2MyOHB5Tm44bnZkUnhVQkFRPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.13.4_x64-setup.exe"
     }
   }
 }
