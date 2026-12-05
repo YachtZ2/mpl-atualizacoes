@@ -1,15 +1,15 @@
 {
-  "version": "0.13.1",
-  "notes": "🔬 Análise com o visual novo (parte 2): Teia, Ciclos e Estatísticas.\n🕸 Teia: as dezenas em círculo; toque numa e veja as 8 parceiras que mais saíram junto com ela, com o esperado e a faixa normal do acaso.\n🔄 Ciclos: o ciclo atual no volante (as que faltam em dourado), o histórico comparado com o acaso (conta exata), os faltantes, a rotação e cada ciclo.\n🛠 Conserto na Lotomania: o 00 passa a contar nos Ciclos (antes o ciclo nunca fechava quando a base guardava o 00 como 0) e nas Estatísticas (soma, moldura, linhas, colunas, Pareto e duques).\n📊 Estatísticas: um cartão por característica com a faixa de 90% e o último concurso, \"Usar na Poda\" com o custo do filtro, duques, trincas e Pareto contra o acaso, e a ordem de saída por posição.",
-  "pub_date": "2026-12-04T22:22:30Z",
+  "version": "0.13.2",
+  "notes": "🏁 Abertura: a janela já abre com o selo \"Abrindo o MPL…\" (e a etapa em que está), no lugar da tela preta.\n⏱ O MPL anota no registro quanto tempo levou cada etapa da abertura (pasta de dados, janela, telas, bases e entrada), para descobrirmos onde está a demora no seu computador.",
+  "pub_date": "2026-12-05T02:08:11Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3JqVytVZFA2Z3picFFrZWptNmpzcjJhcjVseXRaayswWG5Nb3Jlc1ZENnEzbk1rODArWkhNL1FINUE4aVpGNlRFSVBvZklVZXNCSklDVllzY2h4amdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDIyOTUwCWZpbGU6TVBMXzAuMTMuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4xCnh0ZTZzUFRDcis1UXpuVGdQaXpXdHZKb3dXUDFaeWJpcmJsK25qekdwbExzN2JHY0UyZ2dJa0ZjYWR6bElQUzlyc1Voc2h6VkduOGJTdDFHZDNrR0F3PT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.13.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3IyT3hRdG1BYll2cXNTV2t5dVdITDl0WFVqR3hBWmJnZG9Ld2QvMzhzRmpMNnk1MWRNY1hnWTUwL2FCdHNJMkVPQkxVa0pwKzU0RHljWU1KK1BSMEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDM2NDkxCWZpbGU6TVBMXzAuMTMuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4yCnVoeVRBL0xoUnBvbEVjQWwxU2VkbDRzTkcvU3F2MG1JUzZadzZnTjlXNGE0aTI5Mnk3L2c3NnBtVG03SmhKRC9hdkgxV1NPbk9XYzNlZEZheGNmR0FRPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.13.2_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3JqVytVZFA2Z3picFFrZWptNmpzcjJhcjVseXRaayswWG5Nb3Jlc1ZENnEzbk1rODArWkhNL1FINUE4aVpGNlRFSVBvZklVZXNCSklDVllzY2h4amdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDIyOTUwCWZpbGU6TVBMXzAuMTMuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4xCnh0ZTZzUFRDcis1UXpuVGdQaXpXdHZKb3dXUDFaeWJpcmJsK25qekdwbExzN2JHY0UyZ2dJa0ZjYWR6bElQUzlyc1Voc2h6VkduOGJTdDFHZDNrR0F3PT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.13.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3IyT3hRdG1BYll2cXNTV2t5dVdITDl0WFVqR3hBWmJnZG9Ld2QvMzhzRmpMNnk1MWRNY1hnWTUwL2FCdHNJMkVPQkxVa0pwKzU0RHljWU1KK1BSMEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDM2NDkxCWZpbGU6TVBMXzAuMTMuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4yCnVoeVRBL0xoUnBvbEVjQWwxU2VkbDRzTkcvU3F2MG1JUzZadzZnTjlXNGE0aTI5Mnk3L2c3NnBtVG03SmhKRC9hdkgxV1NPbk9XYzNlZEZheGNmR0FRPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.13.2_x64-setup.exe"
     }
   }
 }
