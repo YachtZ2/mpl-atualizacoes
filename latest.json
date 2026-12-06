@@ -1,15 +1,15 @@
 {
-  "version": "0.14.1",
-  "notes": "🛠 Lotomania: o 00 passa a contar em todo o programa. Antes, várias contas tratavam o 00 como se nunca tivesse saído, e ele nunca entrava no RR.\nAgora o 00 tem nota de verdade, pode entrar no RR, pode ser fixado ou proibido (digite 00) e conta como acerto no Target Lock, na validação, nas projeções, no BTM, nos Jogos prontos, no Laboratório e no Conferidor.\nPor isso as notas, o radar e os Jogos prontos da Lotomania podem mudar um pouco. Presets da Lotomania salvos antes continuam com as mesmas escolhas de dezenas; só as notas podem mudar.\nFora o conserto abaixo, nada muda nas outras modalidades, nem nas suas apostas salvas ou no Impressor.\n🛠 Preferências: deixar um campo vazio (ou uma vírgula sobrando) não vira mais a dezena 0 — vale também para o Super Sete.",
-  "pub_date": "2026-12-06T00:45:44Z",
+  "version": "0.14.2",
+  "notes": "📡 Radar: o Target Lock, a Validação andando para frente e as Projeções ganham a tela nova.\n• Target Lock · Passado: o radar como ele estava antes de um concurso que já saiu, com as sorteadas marcadas LOCK (estavam no RR) ou FORA. Ajustes, resultado e o botão VALIDAR lado a lado.\n• Validação: escolha quantos alvos e o intervalo; os cartões mostram a calibração, a média nos alvos novos, o acaso e a perda, com um gráfico e o veredito.\n• Projeções: registre o RR de agora para o próximo concurso; quando o resultado chega, a conferência é feita sozinha e entra na média, comparada com o acaso.\nO K do Target Lock agora é o mesmo do painel. As contas são as de sempre.",
+  "pub_date": "2026-12-06T10:37:07Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3E3WWdYUTR1amhreThKTENwcDd3SktTL05vSjA1Qk42Y2U5eGVCYjd1N1hJWHNxZEI1RVZuOGlvQldNaEYvcDVCZW92M2xndFRTbmhiZStobG5yVlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE3OTQ0CWZpbGU6TVBMXzAuMTQuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC4xCksrcXhPZVFZVnZvNEtnMFNNeDF2ZEtMMEE3ekFWblhSKzVoRGVnSlFEY0hMQWVhSjVSYzM4eWd3SXMrZnUzNEVsa21ZTFoxaUpPTjRoMXZsV0VwYUJ3PT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.14.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb25rWFhaUmwzODd6d2g1M0VHai9GZDVBQXJrckRyVDJWR2hqc0x5NUdueDdxeTRXUDdSbE5ZQ1p1SFlPR1NBcFNWZXRpMmRrallnU3puTFFENWpQZUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTUzNDI2CWZpbGU6TVBMXzAuMTQuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC4yCm80cGtIdG1rL0tYaTFleEs4dHFaa1lJbERHQi9xS0M2UGl0REZSNGxHc2RpUFowaXkwMnJldm9OUzRRanR0Y3prSnlnSWFhOGFiMEVlcytIRklMOUJnPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.14.2_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3E3WWdYUTR1amhreThKTENwcDd3SktTL05vSjA1Qk42Y2U5eGVCYjd1N1hJWHNxZEI1RVZuOGlvQldNaEYvcDVCZW92M2xndFRTbmhiZStobG5yVlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE3OTQ0CWZpbGU6TVBMXzAuMTQuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC4xCksrcXhPZVFZVnZvNEtnMFNNeDF2ZEtMMEE3ekFWblhSKzVoRGVnSlFEY0hMQWVhSjVSYzM4eWd3SXMrZnUzNEVsa21ZTFoxaUpPTjRoMXZsV0VwYUJ3PT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.14.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb25rWFhaUmwzODd6d2g1M0VHai9GZDVBQXJrckRyVDJWR2hqc0x5NUdueDdxeTRXUDdSbE5ZQ1p1SFlPR1NBcFNWZXRpMmRrallnU3puTFFENWpQZUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTUzNDI2CWZpbGU6TVBMXzAuMTQuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC4yCm80cGtIdG1rL0tYaTFleEs4dHFaa1lJbERHQi9xS0M2UGl0REZSNGxHc2RpUFowaXkwMnJldm9OUzRRanR0Y3prSnlnSWFhOGFiMEVlcytIRklMOUJnPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.14.2_x64-setup.exe"
     }
   }
 }
