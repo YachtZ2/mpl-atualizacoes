@@ -1,15 +1,15 @@
 {
-  "version": "0.14.2",
-  "notes": "📡 Radar: o Target Lock, a Validação andando para frente e as Projeções ganham a tela nova.\n• Target Lock · Passado: o radar como ele estava antes de um concurso que já saiu, com as sorteadas marcadas LOCK (estavam no RR) ou FORA. Ajustes, resultado e o botão VALIDAR lado a lado.\n• Validação: escolha quantos alvos e o intervalo; os cartões mostram a calibração, a média nos alvos novos, o acaso e a perda, com um gráfico e o veredito.\n• Projeções: registre o RR de agora para o próximo concurso; quando o resultado chega, a conferência é feita sozinha e entra na média, comparada com o acaso.\nO K do Target Lock agora é o mesmo do painel. As contas são as de sempre.",
-  "pub_date": "2026-12-06T10:37:07Z",
+  "version": "0.14.3",
+  "notes": "📡 Radar quase todo na tela nova: o \"Avançado\" da aba Radar ficou pequeno, só com a Chance real, o Painel das dezenas, o Pool térmico e o Clima térmico (que ganham lugar novo na próxima versão).\n• 💾 Presets na coluna do Target Lock: salvar com nome, aplicar, validar (aplica e roda a validação andando para frente; o resultado fica guardado no preset), apagar, exportar e importar. Aplicar e Apagar perguntam antes.\n• ⭐ Lista de desejos embaixo do painel: dezenas, duplas e triplas como obrigatório, prioritário ou evitar juntas, e importar arquivo (.txt). É a mesma lista da Poda.\n• 📐 Validar o radar: o BTM (o RR de agora em cada concurso que já saiu) e o Otimizador de K, com o acaso como régua e o veredito. Os dois olham só até o alvo do Target Lock, para a Validação medir em concursos que eles não viram. O MPL só sugere um K se algum ficou acima do acaso.\n🛡 Presets importados (ou guardados antes) com texto no nome ou no K: o MPL confere e limpa; nada disso vira código na tela.",
+  "pub_date": "2026-12-07T09:33:14Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb25rWFhaUmwzODd6d2g1M0VHai9GZDVBQXJrckRyVDJWR2hqc0x5NUdueDdxeTRXUDdSbE5ZQ1p1SFlPR1NBcFNWZXRpMmRrallnU3puTFFENWpQZUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTUzNDI2CWZpbGU6TVBMXzAuMTQuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC4yCm80cGtIdG1rL0tYaTFleEs4dHFaa1lJbERHQi9xS0M2UGl0REZSNGxHc2RpUFowaXkwMnJldm9OUzRRanR0Y3prSnlnSWFhOGFiMEVlcytIRklMOUJnPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.14.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3IxYXdzQ093dm5Gekg0UEs2Y0ZoaEZFS2YzN2o4SmdZQTAwa2RUVExPWTFEN3F3clNOU2Z5MHBUSUtPWWFTb2xQNnZ4VEZsaWgyVjBQaE40b3RRNlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjM1OTk0CWZpbGU6TVBMXzAuMTQuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC4zCkUxTTdNTkw2UlF2NW9uZGgwaWw1T21iUHdXUzAxditFTk1PNE90OEJtSFRVQ0l0cnZXUnhyUE1aNjFlVHFnUW9MU2U3T3hrY2dsckM1dFg3cUYvT0FnPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.14.3_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb25rWFhaUmwzODd6d2g1M0VHai9GZDVBQXJrckRyVDJWR2hqc0x5NUdueDdxeTRXUDdSbE5ZQ1p1SFlPR1NBcFNWZXRpMmRrallnU3puTFFENWpQZUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTUzNDI2CWZpbGU6TVBMXzAuMTQuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC4yCm80cGtIdG1rL0tYaTFleEs4dHFaa1lJbERHQi9xS0M2UGl0REZSNGxHc2RpUFowaXkwMnJldm9OUzRRanR0Y3prSnlnSWFhOGFiMEVlcytIRklMOUJnPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.14.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3IxYXdzQ093dm5Gekg0UEs2Y0ZoaEZFS2YzN2o4SmdZQTAwa2RUVExPWTFEN3F3clNOU2Z5MHBUSUtPWWFTb2xQNnZ4VEZsaWgyVjBQaE40b3RRNlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjM1OTk0CWZpbGU6TVBMXzAuMTQuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC4zCkUxTTdNTkw2UlF2NW9uZGgwaWw1T21iUHdXUzAxditFTk1PNE90OEJtSFRVQ0l0cnZXUnhyUE1aNjFlVHFnUW9MU2U3T3hrY2dsckM1dFg3cUYvT0FnPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.14.3_x64-setup.exe"
     }
   }
 }
