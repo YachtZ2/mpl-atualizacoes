@@ -1,15 +1,15 @@
 {
-  "version": "0.14.3",
-  "notes": "📡 Radar quase todo na tela nova: o \"Avançado\" da aba Radar ficou pequeno, só com a Chance real, o Painel das dezenas, o Pool térmico e o Clima térmico (que ganham lugar novo na próxima versão).\n• 💾 Presets na coluna do Target Lock: salvar com nome, aplicar, validar (aplica e roda a validação andando para frente; o resultado fica guardado no preset), apagar, exportar e importar. Aplicar e Apagar perguntam antes.\n• ⭐ Lista de desejos embaixo do painel: dezenas, duplas e triplas como obrigatório, prioritário ou evitar juntas, e importar arquivo (.txt). É a mesma lista da Poda.\n• 📐 Validar o radar: o BTM (o RR de agora em cada concurso que já saiu) e o Otimizador de K, com o acaso como régua e o veredito. Os dois olham só até o alvo do Target Lock, para a Validação medir em concursos que eles não viram. O MPL só sugere um K se algum ficou acima do acaso.\n🛡 Presets importados (ou guardados antes) com texto no nome ou no K: o MPL confere e limpa; nada disso vira código na tela.",
-  "pub_date": "2026-12-07T09:33:14Z",
+  "version": "0.14.4",
+  "notes": "🛡 Segurança: as datas, o Time do Coração, o Mês da Sorte e os nomes das faixas de prêmio que chegam dos sites de resultados agora entram e aparecem só como texto. Dois desses sites não são oficiais; se um deles fosse invadido, um texto com código não vira mais código dentro do MPL. As bases já guardadas são limpas ao abrir. Números e dezenas não mudam.",
+  "pub_date": "2026-12-08T00:52:42Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3IxYXdzQ093dm5Gekg0UEs2Y0ZoaEZFS2YzN2o4SmdZQTAwa2RUVExPWTFEN3F3clNOU2Z5MHBUSUtPWWFTb2xQNnZ4VEZsaWgyVjBQaE40b3RRNlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjM1OTk0CWZpbGU6TVBMXzAuMTQuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC4zCkUxTTdNTkw2UlF2NW9uZGgwaWw1T21iUHdXUzAxditFTk1PNE90OEJtSFRVQ0l0cnZXUnhyUE1aNjFlVHFnUW9MU2U3T3hrY2dsckM1dFg3cUYvT0FnPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.14.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb20wcEEwMnI5Uno4dWpwUWR5Yk1YeHR5cjMyd1VRQnpHY2hYdUhWQ090TERxQ3d3YnVYTllwMXZyUEd5Vlgrbkh4dmRVMGF3NENTZy9PZXhVNHJsL2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjkxMTYyCWZpbGU6TVBMXzAuMTQuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC40Cnc1aXpQVXdUTkFoSkZpcjYwZVdDWFNlYlVZWS9TN1VYcHZTYTdJazlkVHhtNE1PczZ4ZmdIbkNmME5qZzI4Y2trc2tsTGhnOXB4Z095MzhMckZyWkRBPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.14.4_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3IxYXdzQ093dm5Gekg0UEs2Y0ZoaEZFS2YzN2o4SmdZQTAwa2RUVExPWTFEN3F3clNOU2Z5MHBUSUtPWWFTb2xQNnZ4VEZsaWgyVjBQaE40b3RRNlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjM1OTk0CWZpbGU6TVBMXzAuMTQuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC4zCkUxTTdNTkw2UlF2NW9uZGgwaWw1T21iUHdXUzAxditFTk1PNE90OEJtSFRVQ0l0cnZXUnhyUE1aNjFlVHFnUW9MU2U3T3hrY2dsckM1dFg3cUYvT0FnPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.14.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb20wcEEwMnI5Uno4dWpwUWR5Yk1YeHR5cjMyd1VRQnpHY2hYdUhWQ090TERxQ3d3YnVYTllwMXZyUEd5Vlgrbkh4dmRVMGF3NENTZy9PZXhVNHJsL2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjkxMTYyCWZpbGU6TVBMXzAuMTQuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC40Cnc1aXpQVXdUTkFoSkZpcjYwZVdDWFNlYlVZWS9TN1VYcHZTYTdJazlkVHhtNE1PczZ4ZmdIbkNmME5qZzI4Y2trc2tsTGhnOXB4Z095MzhMckZyWkRBPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.14.4_x64-setup.exe"
     }
   }
 }
