@@ -1,15 +1,15 @@
 {
-  "version": "0.14.5",
-  "notes": "📅 Acessórios: no Dia de Sorte cada jogo agora sai com o Mês da Sorte, na Timemania com o Time do Coração e na +Milionária com os trevos de cada jogo (de 2 a 6). Nos Jogos prontos e no Montar jogos você escolhe: um de cada (padrão), ao acaso ou um só. O acessório vai no TXT (ex.: 01 05 12 18 22 27 31 AGO), na aposta registrada, no Impressor e na conferência: o prêmio do mês ou do time entra no total (numa aposta de 8 dezenas, o mês vale 8 vezes).\n• ✅ Botão Conferir em cada aposta do Diário: abre o Conferidor com ela.\n• +Milionária: 3 acertos sem trevo não aparece mais como prêmio.\n• 💡 A dica aberta agora acompanha a troca de modalidade.",
-  "pub_date": "2026-12-08T11:35:39Z",
+  "version": "0.14.6",
+  "notes": "📡 Acessórios pelo radar: no Dia de Sorte, na Timemania e na +Milionária há um 4º modo, \"pelo radar\" — o mês, o time ou os trevos que mais saíram na janela, o mesmo em todos os jogos. Ao lado aparece a medida andando para frente: quantas vezes essa regra teria acertado no passado, contra o acaso (1 em 12 no mês). Se der \"igual ao acaso\", é isso mesmo: o histórico não ajuda a escolher; \"um de cada\" continua o padrão.",
+  "pub_date": "2026-12-09T11:35:55Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3R5cWg1aUhaVHVITkpJaUU1QUFsRjBkZ0lIcVR5TGVMbXV3R1JOMnZraXh1V3R0NDFKSzZKWGJTeUo4UHFhdEQ0ZThCa1RPT0ZvNUg0by9WMFh2VFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI5NzM5CWZpbGU6TVBMXzAuMTQuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC41CkRMMktQQ3lKNU9sL1daaDJad29UN1FzbGxZVmpZVnFCNFhGOUpzeWZOcG90dytIbFpRTGRYTmNJRnBNdGRNOE9xQkgwYUQxNi9BS3pQdWN1eVdYVUFBPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.14.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb250bUJ1MWxLc002cGpaQWZlN3pGU2hWL0c4MkJYOFVOUHB5Qld2NHRRSE4xMFp4WkllSytiQnBNNUwzdzVMdGFobEREeEZMcS9keERKM0VHdWp0d2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE2MTU1CWZpbGU6TVBMXzAuMTQuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC42CjZrbkFQZEJVdXNjU1E0VGs5NmN5UUYvRkliYlY3azk4WTE5SEpHMVZtS2hZTTNtaVpZNW9scnFnaytrcENVUUhSOWxQRHlKOUE4OHVlR283OE5wL0RRPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.14.6_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3R5cWg1aUhaVHVITkpJaUU1QUFsRjBkZ0lIcVR5TGVMbXV3R1JOMnZraXh1V3R0NDFKSzZKWGJTeUo4UHFhdEQ0ZThCa1RPT0ZvNUg0by9WMFh2VFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI5NzM5CWZpbGU6TVBMXzAuMTQuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC41CkRMMktQQ3lKNU9sL1daaDJad29UN1FzbGxZVmpZVnFCNFhGOUpzeWZOcG90dytIbFpRTGRYTmNJRnBNdGRNOE9xQkgwYUQxNi9BS3pQdWN1eVdYVUFBPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.14.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb250bUJ1MWxLc002cGpaQWZlN3pGU2hWL0c4MkJYOFVOUHB5Qld2NHRRSE4xMFp4WkllSytiQnBNNUwzdzVMdGFobEREeEZMcS9keERKM0VHdWp0d2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE2MTU1CWZpbGU6TVBMXzAuMTQuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC42CjZrbkFQZEJVdXNjU1E0VGs5NmN5UUYvRkliYlY3azk4WTE5SEpHMVZtS2hZTTNtaVpZNW9scnFnaytrcENVUUhSOWxQRHlKOUE4OHVlR283OE5wL0RRPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.14.6_x64-setup.exe"
     }
   }
 }
