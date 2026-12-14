@@ -1,15 +1,15 @@
 {
-  "version": "0.14.7",
-  "notes": "🧭 Ícones no menu e nos títulos: cada tela mostra a sua figura grande ao lado do nome, como nos quadros aprovados, e cada sub-aba do menu ganhou um ícone pequeno. As telas com figura própria (Modo cópia, Arquivos e validação, Rota viva, as 8 ferramentas do Lab Quant e o Backtest) usam a dela; as outras usam a do grupo até as telas novas chegarem.",
-  "pub_date": "2026-12-09T23:53:13Z",
+  "version": "0.14.8",
+  "notes": "🖨 Imprimir direto do Diário: cada aposta de Minhas apostas ganhou o botão 🖨 Imprimir, que leva os jogos (com o mês, o time ou os trevos de cada um) para o Impressor, sem baixar o TXT. No Impressor, trocar o mês ou o time de um jogo que já veio com um, ou sortear por cima, agora pergunta antes. No Dia de Sorte, um aviso lembra que o mês vale para o volante inteiro. E em Meus jogos aparece a lista dos seus jogos, um por um, o último guardado em cima, com busca por números.",
+  "pub_date": "2026-12-14T01:24:16Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2lrODluQWRkTzcyK3I5WlJiZ2xQRlB1bnlmZTVqWGswVUI5T1Ava0xRaFpvSjJNV0FoaEROWFJMbm9hSW1nNFJlTkhWZ3ZvLzI3R2VSSGJwVnJqREFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODYwMzkzCWZpbGU6TVBMXzAuMTQuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC43CjZzNWNtM3k4WnZKOHhFMGovcE5qdTNNRThyR3plTEJDOE5xMnF0ZUZ0WWtSb0dUN0l2NUprUm55UFk1cHBmK1hqQW4yall1SUVDMldRN1g5ZUF3QkR3PT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.14.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3M1Mjh2c3BrNDBmOXpDWFp6YURVanFiM0h1SzZ2OGlLT3RDYkRURVk3YkNvbzMyUTFibGRnM0JNbitSbEo0T0kvUllhQnRUa1drVFE5MXZ0aEpyaHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjExNDU2CWZpbGU6TVBMXzAuMTQuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC44CmozdE9CWnJHL2JTSEF2d2VLTlVyelJXTWNFVjlCTVgxTTY3Wlc5RzFVNUdSK2hwekY1UWZzbDdWbEFPMGRQOVRFNFVjaXB0dlBpSkdnSkdmT2RxOURRPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.14.8_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2lrODluQWRkTzcyK3I5WlJiZ2xQRlB1bnlmZTVqWGswVUI5T1Ava0xRaFpvSjJNV0FoaEROWFJMbm9hSW1nNFJlTkhWZ3ZvLzI3R2VSSGJwVnJqREFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODYwMzkzCWZpbGU6TVBMXzAuMTQuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC43CjZzNWNtM3k4WnZKOHhFMGovcE5qdTNNRThyR3plTEJDOE5xMnF0ZUZ0WWtSb0dUN0l2NUprUm55UFk1cHBmK1hqQW4yall1SUVDMldRN1g5ZUF3QkR3PT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.14.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3M1Mjh2c3BrNDBmOXpDWFp6YURVanFiM0h1SzZ2OGlLT3RDYkRURVk3YkNvbzMyUTFibGRnM0JNbitSbEo0T0kvUllhQnRUa1drVFE5MXZ0aEpyaHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjExNDU2CWZpbGU6TVBMXzAuMTQuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC44CmozdE9CWnJHL2JTSEF2d2VLTlVyelJXTWNFVjlCTVgxTTY3Wlc5RzFVNUdSK2hwekY1UWZzbDdWbEFPMGRQOVRFNFVjaXB0dlBpSkdnSkdmT2RxOURRPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.14.8_x64-setup.exe"
     }
   }
 }
