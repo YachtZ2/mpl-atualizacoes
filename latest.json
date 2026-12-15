@@ -1,15 +1,15 @@
 {
-  "version": "0.14.9",
-  "notes": "🗺 O papiro do quadro aprovado: em Base › Papiro, a história da modalidade vira um mapa de pontos numa folha de pergaminho entre dois rolos, que se desenrola ao abrir. Cada ponto é um trecho de concursos, do primeiro (oeste) ao mais recente (leste); os que entram nas contas ficam verdes. Os três modos (inteiro, um pedaço, últimos) ganharam um mapinha. O recorte e as contas são os mesmos de antes.",
-  "pub_date": "2026-12-15T02:12:15Z",
+  "version": "0.15.0",
+  "notes": "🎯 O Avançado saiu do Radar: cada cartão ganhou lugar na tela nova. Em Análise › Dezenas (sub-aba nova) ficam a mira (Chance real, Força histórica e Térmico) e o Painel das dezenas, com a ficha da dezena ao lado. Em Montar jogos › Poda, o bloco 🌡 Térmico junta o Pool térmico, o Boletim do clima (o antigo cartão Clima térmico) e as faixas do Perfil térmico. As contas são as mesmas de antes.",
+  "pub_date": "2026-12-15T11:58:25Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2lidVhuajEvYStjNTFXUDlBWmpBdUliSWk4aVowc3M3dGhpaWx5TFI1TzlVakhEdmZUazB2ZVFPZXpTdXFlWERCZ2syZ3lJdjlTNGsvK2JHNUVwK0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzAwNzM1CWZpbGU6TVBMXzAuMTQuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC45Cm01N1EwSklhbTNBdXhwR1M4a2x4aXJJeTd2VFd5dS9uODkweUFCdTBXam5TYThTODBHaUIxcUFrR2IvbVZ1VHh5OHhvcytEOTJtOC9FUFNvbzk4R0JRPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.14.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb25vYnVpU0RtTExvLzlvZDR6TXI2cWVGMXZOcUYrZDJNNW9kdTk5Nm5oSVVlakIxNkR4M3dpNkFtRDc4OXJZZnM0aDhvS2JydURLeVBuVGU0WnNObUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM1OTA1CWZpbGU6TVBMXzAuMTUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNS4wClFiOE1DV2tnUGxnQ2RMNkdiMjdUMVljZmVNRU9FMC9NUjZwNnlvL2YzeURiYWxPcHpVc3lOaDZzdy91cDdIUFBlSHk2d1BaelhXL2tpUW5lU0k3V0FBPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.15.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2lidVhuajEvYStjNTFXUDlBWmpBdUliSWk4aVowc3M3dGhpaWx5TFI1TzlVakhEdmZUazB2ZVFPZXpTdXFlWERCZ2syZ3lJdjlTNGsvK2JHNUVwK0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzAwNzM1CWZpbGU6TVBMXzAuMTQuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC45Cm01N1EwSklhbTNBdXhwR1M4a2x4aXJJeTd2VFd5dS9uODkweUFCdTBXam5TYThTODBHaUIxcUFrR2IvbVZ1VHh5OHhvcytEOTJtOC9FUFNvbzk4R0JRPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.14.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb25vYnVpU0RtTExvLzlvZDR6TXI2cWVGMXZOcUYrZDJNNW9kdTk5Nm5oSVVlakIxNkR4M3dpNkFtRDc4OXJZZnM0aDhvS2JydURLeVBuVGU0WnNObUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM1OTA1CWZpbGU6TVBMXzAuMTUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNS4wClFiOE1DV2tnUGxnQ2RMNkdiMjdUMVljZmVNRU9FMC9NUjZwNnlvL2YzeURiYWxPcHpVc3lOaDZzdy91cDdIUFBlSHk2d1BaelhXL2tpUW5lU0k3V0FBPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.15.0_x64-setup.exe"
     }
   }
 }
