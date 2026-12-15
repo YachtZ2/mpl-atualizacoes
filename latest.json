@@ -1,15 +1,15 @@
 {
-  "version": "0.14.8",
-  "notes": "🖨 Imprimir direto do Diário: cada aposta de Minhas apostas ganhou o botão 🖨 Imprimir, que leva os jogos (com o mês, o time ou os trevos de cada um) para o Impressor, sem baixar o TXT. No Impressor, trocar o mês ou o time de um jogo que já veio com um, ou sortear por cima, agora pergunta antes. No Dia de Sorte, um aviso lembra que o mês vale para o volante inteiro. E em Meus jogos aparece a lista dos seus jogos, um por um, o último guardado em cima, com busca por números.",
-  "pub_date": "2026-12-14T01:24:16Z",
+  "version": "0.14.9",
+  "notes": "🗺 O papiro do quadro aprovado: em Base › Papiro, a história da modalidade vira um mapa de pontos numa folha de pergaminho entre dois rolos, que se desenrola ao abrir. Cada ponto é um trecho de concursos, do primeiro (oeste) ao mais recente (leste); os que entram nas contas ficam verdes. Os três modos (inteiro, um pedaço, últimos) ganharam um mapinha. O recorte e as contas são os mesmos de antes.",
+  "pub_date": "2026-12-15T02:12:15Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3M1Mjh2c3BrNDBmOXpDWFp6YURVanFiM0h1SzZ2OGlLT3RDYkRURVk3YkNvbzMyUTFibGRnM0JNbitSbEo0T0kvUllhQnRUa1drVFE5MXZ0aEpyaHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjExNDU2CWZpbGU6TVBMXzAuMTQuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC44CmozdE9CWnJHL2JTSEF2d2VLTlVyelJXTWNFVjlCTVgxTTY3Wlc5RzFVNUdSK2hwekY1UWZzbDdWbEFPMGRQOVRFNFVjaXB0dlBpSkdnSkdmT2RxOURRPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.14.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2lidVhuajEvYStjNTFXUDlBWmpBdUliSWk4aVowc3M3dGhpaWx5TFI1TzlVakhEdmZUazB2ZVFPZXpTdXFlWERCZ2syZ3lJdjlTNGsvK2JHNUVwK0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzAwNzM1CWZpbGU6TVBMXzAuMTQuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC45Cm01N1EwSklhbTNBdXhwR1M4a2x4aXJJeTd2VFd5dS9uODkweUFCdTBXam5TYThTODBHaUIxcUFrR2IvbVZ1VHh5OHhvcytEOTJtOC9FUFNvbzk4R0JRPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.14.9_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3M1Mjh2c3BrNDBmOXpDWFp6YURVanFiM0h1SzZ2OGlLT3RDYkRURVk3YkNvbzMyUTFibGRnM0JNbitSbEo0T0kvUllhQnRUa1drVFE5MXZ0aEpyaHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjExNDU2CWZpbGU6TVBMXzAuMTQuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC44CmozdE9CWnJHL2JTSEF2d2VLTlVyelJXTWNFVjlCTVgxTTY3Wlc5RzFVNUdSK2hwekY1UWZzbDdWbEFPMGRQOVRFNFVjaXB0dlBpSkdnSkdmT2RxOURRPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.14.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2lidVhuajEvYStjNTFXUDlBWmpBdUliSWk4aVowc3M3dGhpaWx5TFI1TzlVakhEdmZUazB2ZVFPZXpTdXFlWERCZ2syZ3lJdjlTNGsvK2JHNUVwK0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzAwNzM1CWZpbGU6TVBMXzAuMTQuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNC45Cm01N1EwSklhbTNBdXhwR1M4a2x4aXJJeTd2VFd5dS9uODkweUFCdTBXam5TYThTODBHaUIxcUFrR2IvbVZ1VHh5OHhvcytEOTJtOC9FUFNvbzk4R0JRPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.14.9_x64-setup.exe"
     }
   }
 }
