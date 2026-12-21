@@ -1,15 +1,15 @@
 {
-  "version": "0.15.1",
-  "notes": "🔢 Lotomania: o 00 agora conta igual em tudo. O filtro de repetidas do concurso anterior e a nota de estrutura dos jogos no Ranking (soma, repetidas, faixas e espaçamentos) passam a ver o 00 do sorteio e o 00 do seu jogo como a mesma dezena. Na Lotomania, jogos com o 00 podem mudar um pouco de posição no Ranking. As outras modalidades não mudam.",
-  "pub_date": "2026-12-21T12:44:16Z",
+  "version": "0.16.0",
+  "notes": "💡 As dicas no visual novo: o cartão que aparece na primeira vez em cada tela e o botão 💡 Dicas ganharam a cara das telas novas (selo 💡 DICA, filete dourado, letras e botões novos). Os textos e o funcionamento são os mesmos: ENTENDI fecha, \"Não mostrar mais dicas\" desliga, e o 💡 Como ler do Lab Quant, do Backtest, da Ajuda e dos Jogos prontos usa o cartão novo. As dicas foram revistas para apontar os lugares de agora (Resumo, Arquivos e validação, Atualizar, Papiro, Análise › Dezenas, bloco 🌡 Térmico da Poda, pasta Documentos › MPL › MPL-dados).",
+  "pub_date": "2026-12-21T18:56:42Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb25LeG80RHdyMnAvT3B6eCtFMWVqV0pGMVJOSDFDUDcwdmNtTnN2MXZiMkdDejlQM0krVHZvclJTZm4xZ05YTkw3WHh4U1BQd205emEwdXVHOE0wbFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU3MDU2CWZpbGU6TVBMXzAuMTUuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNS4xCmtNTWpsY0hSamNNQ3FHeXhTbCt6czFvU055ZTBVV2x3OWphbTV0R2RuV2wyMGFkSEdXemlLVTU5SSt5OTlPQTB4Y1NCZlp1TVVIdDRaQXNFaGh5ZURBPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.15.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3FxSWh5R0pPM3JXOEJMdGJlUkl0WGVZUXowbGt2ckFqTndYdTNESjNoaXo0aFlMS0NNbzhMRHYxQzRyWTRxNjlxRTJQWUFpWUdOd3JNTkZRZEJLSGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODc5NDAyCWZpbGU6TVBMXzAuMTYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNi4wCjdnd2ViSk1uK3EyT1FIZzlpRVhqN1o5TzVrZDZDREdaYzBNVG5vYjFERDFWOU14bXBIaE5tMVhTQ0FOaSszclQxTUNTNVAvRSs2Smh5VUdWb1paZkNnPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.16.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb25LeG80RHdyMnAvT3B6eCtFMWVqV0pGMVJOSDFDUDcwdmNtTnN2MXZiMkdDejlQM0krVHZvclJTZm4xZ05YTkw3WHh4U1BQd205emEwdXVHOE0wbFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU3MDU2CWZpbGU6TVBMXzAuMTUuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNS4xCmtNTWpsY0hSamNNQ3FHeXhTbCt6czFvU055ZTBVV2x3OWphbTV0R2RuV2wyMGFkSEdXemlLVTU5SSt5OTlPQTB4Y1NCZlp1TVVIdDRaQXNFaGh5ZURBPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.15.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3FxSWh5R0pPM3JXOEJMdGJlUkl0WGVZUXowbGt2ckFqTndYdTNESjNoaXo0aFlMS0NNbzhMRHYxQzRyWTRxNjlxRTJQWUFpWUdOd3JNTkZRZEJLSGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODc5NDAyCWZpbGU6TVBMXzAuMTYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNi4wCjdnd2ViSk1uK3EyT1FIZzlpRVhqN1o5TzVrZDZDREdaYzBNVG5vYjFERDFWOU14bXBIaE5tMVhTQ0FOaSszclQxTUNTNVAvRSs2Smh5VUdWb1paZkNnPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.16.0_x64-setup.exe"
     }
   }
 }
