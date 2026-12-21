@@ -1,15 +1,15 @@
 {
-  "version": "0.15.0",
-  "notes": "🎯 O Avançado saiu do Radar: cada cartão ganhou lugar na tela nova. Em Análise › Dezenas (sub-aba nova) ficam a mira (Chance real, Força histórica e Térmico) e o Painel das dezenas, com a ficha da dezena ao lado. Em Montar jogos › Poda, o bloco 🌡 Térmico junta o Pool térmico, o Boletim do clima (o antigo cartão Clima térmico) e as faixas do Perfil térmico. As contas são as mesmas de antes.",
-  "pub_date": "2026-12-15T11:58:25Z",
+  "version": "0.15.1",
+  "notes": "🔢 Lotomania: o 00 agora conta igual em tudo. O filtro de repetidas do concurso anterior e a nota de estrutura dos jogos no Ranking (soma, repetidas, faixas e espaçamentos) passam a ver o 00 do sorteio e o 00 do seu jogo como a mesma dezena. Na Lotomania, jogos com o 00 podem mudar um pouco de posição no Ranking. As outras modalidades não mudam.",
+  "pub_date": "2026-12-21T12:44:16Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb25vYnVpU0RtTExvLzlvZDR6TXI2cWVGMXZOcUYrZDJNNW9kdTk5Nm5oSVVlakIxNkR4M3dpNkFtRDc4OXJZZnM0aDhvS2JydURLeVBuVGU0WnNObUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM1OTA1CWZpbGU6TVBMXzAuMTUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNS4wClFiOE1DV2tnUGxnQ2RMNkdiMjdUMVljZmVNRU9FMC9NUjZwNnlvL2YzeURiYWxPcHpVc3lOaDZzdy91cDdIUFBlSHk2d1BaelhXL2tpUW5lU0k3V0FBPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.15.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb25LeG80RHdyMnAvT3B6eCtFMWVqV0pGMVJOSDFDUDcwdmNtTnN2MXZiMkdDejlQM0krVHZvclJTZm4xZ05YTkw3WHh4U1BQd205emEwdXVHOE0wbFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU3MDU2CWZpbGU6TVBMXzAuMTUuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNS4xCmtNTWpsY0hSamNNQ3FHeXhTbCt6czFvU055ZTBVV2x3OWphbTV0R2RuV2wyMGFkSEdXemlLVTU5SSt5OTlPQTB4Y1NCZlp1TVVIdDRaQXNFaGh5ZURBPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.15.1_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb25vYnVpU0RtTExvLzlvZDR6TXI2cWVGMXZOcUYrZDJNNW9kdTk5Nm5oSVVlakIxNkR4M3dpNkFtRDc4OXJZZnM0aDhvS2JydURLeVBuVGU0WnNObUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM1OTA1CWZpbGU6TVBMXzAuMTUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNS4wClFiOE1DV2tnUGxnQ2RMNkdiMjdUMVljZmVNRU9FMC9NUjZwNnlvL2YzeURiYWxPcHpVc3lOaDZzdy91cDdIUFBlSHk2d1BaelhXL2tpUW5lU0k3V0FBPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.15.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb25LeG80RHdyMnAvT3B6eCtFMWVqV0pGMVJOSDFDUDcwdmNtTnN2MXZiMkdDejlQM0krVHZvclJTZm4xZ05YTkw3WHh4U1BQd205emEwdXVHOE0wbFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU3MDU2CWZpbGU6TVBMXzAuMTUuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNS4xCmtNTWpsY0hSamNNQ3FHeXhTbCt6czFvU055ZTBVV2x3OWphbTV0R2RuV2wyMGFkSEdXemlLVTU5SSt5OTlPQTB4Y1NCZlp1TVVIdDRaQXNFaGh5ZURBPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.15.1_x64-setup.exe"
     }
   }
 }
