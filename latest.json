@@ -1,15 +1,15 @@
 {
-  "version": "0.16.0",
-  "notes": "💡 As dicas no visual novo: o cartão que aparece na primeira vez em cada tela e o botão 💡 Dicas ganharam a cara das telas novas (selo 💡 DICA, filete dourado, letras e botões novos). Os textos e o funcionamento são os mesmos: ENTENDI fecha, \"Não mostrar mais dicas\" desliga, e o 💡 Como ler do Lab Quant, do Backtest, da Ajuda e dos Jogos prontos usa o cartão novo. As dicas foram revistas para apontar os lugares de agora (Resumo, Arquivos e validação, Atualizar, Papiro, Análise › Dezenas, bloco 🌡 Térmico da Poda, pasta Documentos › MPL › MPL-dados).",
-  "pub_date": "2026-12-21T18:56:42Z",
+  "version": "0.16.1",
+  "notes": "🧹 Telas mais limpas: as gavetas \"Avançado… de sempre\" que só repetiam o que a tela nova já mostra saíram de vista (Resumo, Papiro, Arquivos, Atualizar, Caixa, Pesos, Ciclos, Estatísticas). O que só existia nelas ficou, com nome próprio: 🗂 Backup das configurações (Arquivos), ⚡ Atualização rápida pelo espelho (Atualizar), Modalidade personalizada, Suas preferências por dezena (Scores), Duplas e triplas mais fortes (Teia) e Perfil do sorteio e Revelar (Ficha 720). No Super Sete, a tabela dos Scores e o formulário dos Pesos (por coluna) continuam à vista.",
+  "pub_date": "2026-12-22T08:36:26Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3FxSWh5R0pPM3JXOEJMdGJlUkl0WGVZUXowbGt2ckFqTndYdTNESjNoaXo0aFlMS0NNbzhMRHYxQzRyWTRxNjlxRTJQWUFpWUdOd3JNTkZRZEJLSGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODc5NDAyCWZpbGU6TVBMXzAuMTYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNi4wCjdnd2ViSk1uK3EyT1FIZzlpRVhqN1o5TzVrZDZDREdaYzBNVG5vYjFERDFWOU14bXBIaE5tMVhTQ0FOaSszclQxTUNTNVAvRSs2Smh5VUdWb1paZkNnPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.16.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2s4d0RwVXhmbkI4RVFQMXJ2RGp6WWx3WWZFUk90MVJrSkUzYkRGWW9LK1JISWUxTkZ3c1JFY2J3MSt2Z0R6UkRnU0FFWlNDYlZ1TDVwOUxqWmlvZGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTI4NTg2CWZpbGU6TVBMXzAuMTYuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNi4xCmp1R3FOMDdPWmlPSU03UkVXWXRxWlg5OEFuTGhoMjIvUlBqc1dCd1RBSmY4L2Mrbk5sU283ZWt6azMrRDJrYU9kVmFsMmFmbE0xeTNLaUIxUnp2UENnPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.16.1_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3FxSWh5R0pPM3JXOEJMdGJlUkl0WGVZUXowbGt2ckFqTndYdTNESjNoaXo0aFlMS0NNbzhMRHYxQzRyWTRxNjlxRTJQWUFpWUdOd3JNTkZRZEJLSGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODc5NDAyCWZpbGU6TVBMXzAuMTYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNi4wCjdnd2ViSk1uK3EyT1FIZzlpRVhqN1o5TzVrZDZDREdaYzBNVG5vYjFERDFWOU14bXBIaE5tMVhTQ0FOaSszclQxTUNTNVAvRSs2Smh5VUdWb1paZkNnPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.16.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2s4d0RwVXhmbkI4RVFQMXJ2RGp6WWx3WWZFUk90MVJrSkUzYkRGWW9LK1JISWUxTkZ3c1JFY2J3MSt2Z0R6UkRnU0FFWlNDYlZ1TDVwOUxqWmlvZGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTI4NTg2CWZpbGU6TVBMXzAuMTYuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNi4xCmp1R3FOMDdPWmlPSU03UkVXWXRxWlg5OEFuTGhoMjIvUlBqc1dCd1RBSmY4L2Mrbk5sU283ZWt6azMrRDJrYU9kVmFsMmFmbE0xeTNLaUIxUnp2UENnPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.16.1_x64-setup.exe"
     }
   }
 }
