@@ -1,15 +1,15 @@
 {
-  "version": "0.16.2",
-  "notes": "📌 O MPL agora fala em jogos, não em apostas: \"Salvar jogos para o concurso\", \"Jogos por concurso\" (antes Minhas apostas), \"Adicionar jogos de fora do MPL\" e custo e prêmios simulados. Depois de salvar, uma janela mostra onde os jogos ficaram e oferece TXT, modo cópia ou impressão dos volantes. 🎯 A mira de Análise › Dezenas ganhou o visual novo, com todos os números legíveis. 🖨 Imprimir a tela do Radar (Ctrl+P) não sai mais em branco. Os planos passam a se chamar Essencial, Avançado e Completo, e o Impressor abre a partir do Avançado (na beta, tudo continua liberado). Os seus jogos salvos continuam os mesmos.",
-  "pub_date": "2026-12-22T12:40:31Z",
+  "version": "0.17.0",
+  "notes": "Backup das configurações mais seguro: ao importar, o MPL confere cada item, mostra o que vai trocar e só muda depois do seu sim.\nAntes de trocar, guarda uma cópia do que você tem hoje em MPL-dados › config › antes-da-importacao. Para voltar atrás, importe essa cópia.\nO backup não leva nem muda o seu plano.\nSuper Sete: o filtro de dezenas obrigatórias (PIN) vazio não recusa mais jogos sem o 0.\nOs resultados novos ocupam menos espaço na base (só os dados usados são guardados).",
+  "pub_date": "2026-12-23T09:04:51Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3VwcWt4ODQyZ3Z3YTlPK1JreW1HRHVLK1UyejUzRjRWVjAyNTNzOUZxVHhhQ25EdnFIdGI0ZDhxc1dFMG5TU0NtV0JxMHlJMitjNzNaVk5XSEx6a0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTQzMjMxCWZpbGU6TVBMXzAuMTYuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNi4yCjlkeEpJK1NuR0tyUGM1VDVEZ2ZPd01VYWEwMXVHbWRyQlV1Q1UxbVlMcVVFSDExay9temgvSXpBRnlYU2dlM3JBNWZsOUxBSVYzaHo0Z1FuZ1JaVUJnPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.16.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2tVYlpHWE9Ba1VWUlkwdXArZk1taXJYTFU2NEhzZ0FudjBLT1FKWEl6MGdacmpHYW94aDUrY2lPaGhRRko5QXlQY2NQSVBUbU5TdEhKWFZ1SUs4U0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE2NjkxCWZpbGU6TVBMXzAuMTcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNy4wClJBUHNIMXY0VVdPM0VDZnZHQnY3SkVvdCt6eThielQxSlJ1bjlMSDZ4WUNnZStlUW0xMXJsY0Uzd0s1L1FDbTRKaFhneTdLa2FRcFpZQjJ1OURGVUJnPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.17.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3VwcWt4ODQyZ3Z3YTlPK1JreW1HRHVLK1UyejUzRjRWVjAyNTNzOUZxVHhhQ25EdnFIdGI0ZDhxc1dFMG5TU0NtV0JxMHlJMitjNzNaVk5XSEx6a0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTQzMjMxCWZpbGU6TVBMXzAuMTYuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNi4yCjlkeEpJK1NuR0tyUGM1VDVEZ2ZPd01VYWEwMXVHbWRyQlV1Q1UxbVlMcVVFSDExay9temgvSXpBRnlYU2dlM3JBNWZsOUxBSVYzaHo0Z1FuZ1JaVUJnPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.16.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2tVYlpHWE9Ba1VWUlkwdXArZk1taXJYTFU2NEhzZ0FudjBLT1FKWEl6MGdacmpHYW94aDUrY2lPaGhRRko5QXlQY2NQSVBUbU5TdEhKWFZ1SUs4U0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE2NjkxCWZpbGU6TVBMXzAuMTcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNy4wClJBUHNIMXY0VVdPM0VDZnZHQnY3SkVvdCt6eThielQxSlJ1bjlMSDZ4WUNnZStlUW0xMXJsY0Uzd0s1L1FDbTRKaFhneTdLa2FRcFpZQjJ1OURGVUJnPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.17.0_x64-setup.exe"
     }
   }
 }
