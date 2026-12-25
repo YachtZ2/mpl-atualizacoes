@@ -1,15 +1,15 @@
 {
-  "version": "0.17.0",
-  "notes": "Backup das configurações mais seguro: ao importar, o MPL confere cada item, mostra o que vai trocar e só muda depois do seu sim.\nAntes de trocar, guarda uma cópia do que você tem hoje em MPL-dados › config › antes-da-importacao. Para voltar atrás, importe essa cópia.\nO backup não leva nem muda o seu plano.\nSuper Sete: o filtro de dezenas obrigatórias (PIN) vazio não recusa mais jogos sem o 0.\nOs resultados novos ocupam menos espaço na base (só os dados usados são guardados).",
-  "pub_date": "2026-12-23T09:04:51Z",
+  "version": "0.17.2",
+  "notes": "Mega da Virada: este ano o sorteio (concurso 3.100) é em 1º de janeiro, às 11h. O vigia de sorteios agora olha desde as 11h nesse dia e também aos domingos, que desde julho têm sorteio às 11h.\nValor dos prêmios: a CAIXA publica primeiro os números e só depois os valores. O MPL agora volta para buscar os valores, refaz a conta dos seus jogos e mostra a janela de novo.\nBase atrasada: ao salvar jogos, o MPL usa o próximo concurso de verdade e avisa se a sua base ficou para trás. Antes, os jogos podiam ficar para um concurso já sorteado.\nResultado de um mês com jogos do mês anterior: o resumo mostra o mês em que os jogos foram salvos.\nO aviso \"A CAIXA não respondeu\" não aparece mais quando a CAIXA respondeu e só não havia concurso novo.\nImpressor: quando os jogos são para a Mega da Virada, ele já abre no volante especial e explica por quê. Você pode trocar para o comum.\nA teimosinha escolhida em Jogos prontos e no Exportar já vai marcada para a folha, e o Impressor recebe sempre todos os jogos.",
+  "pub_date": "2026-12-25T11:31:27Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2tVYlpHWE9Ba1VWUlkwdXArZk1taXJYTFU2NEhzZ0FudjBLT1FKWEl6MGdacmpHYW94aDUrY2lPaGhRRko5QXlQY2NQSVBUbU5TdEhKWFZ1SUs4U0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE2NjkxCWZpbGU6TVBMXzAuMTcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNy4wClJBUHNIMXY0VVdPM0VDZnZHQnY3SkVvdCt6eThielQxSlJ1bjlMSDZ4WUNnZStlUW0xMXJsY0Uzd0s1L1FDbTRKaFhneTdLa2FRcFpZQjJ1OURGVUJnPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.17.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3NYWmk3and4NFpXMEs4bFRBRGh3WFN3a0FUZnF1RjhmLy9XWlByT2pSa1pPeXg5d1gwdnkyQ2VxbHBORUovRFZXNXlUNytna1NTVmJmajlBdm1MTGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk4Mjg3CWZpbGU6TVBMXzAuMTcuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNy4yCm12WllqaHl3QldwSWJ2enNKZmkvTEh1M3pNYWFBZjBTcU1qMlpDajArL0xxTGpFbHdtcW5uUG95MDIvTnZWSkF0WkxwQVhiM2kvNE02MituR0N4eURRPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.17.2_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2tVYlpHWE9Ba1VWUlkwdXArZk1taXJYTFU2NEhzZ0FudjBLT1FKWEl6MGdacmpHYW94aDUrY2lPaGhRRko5QXlQY2NQSVBUbU5TdEhKWFZ1SUs4U0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE2NjkxCWZpbGU6TVBMXzAuMTcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNy4wClJBUHNIMXY0VVdPM0VDZnZHQnY3SkVvdCt6eThielQxSlJ1bjlMSDZ4WUNnZStlUW0xMXJsY0Uzd0s1L1FDbTRKaFhneTdLa2FRcFpZQjJ1OURGVUJnPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.17.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3NYWmk3and4NFpXMEs4bFRBRGh3WFN3a0FUZnF1RjhmLy9XWlByT2pSa1pPeXg5d1gwdnkyQ2VxbHBORUovRFZXNXlUNytna1NTVmJmajlBdm1MTGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk4Mjg3CWZpbGU6TVBMXzAuMTcuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNy4yCm12WllqaHl3QldwSWJ2enNKZmkvTEh1M3pNYWFBZjBTcU1qMlpDajArL0xxTGpFbHdtcW5uUG95MDIvTnZWSkF0WkxwQVhiM2kvNE02MituR0N4eURRPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.17.2_x64-setup.exe"
     }
   }
 }
