@@ -1,15 +1,15 @@
 {
-  "version": "0.17.2",
-  "notes": "Mega da Virada: este ano o sorteio (concurso 3.100) é em 1º de janeiro, às 11h. O vigia de sorteios agora olha desde as 11h nesse dia e também aos domingos, que desde julho têm sorteio às 11h.\nValor dos prêmios: a CAIXA publica primeiro os números e só depois os valores. O MPL agora volta para buscar os valores, refaz a conta dos seus jogos e mostra a janela de novo.\nBase atrasada: ao salvar jogos, o MPL usa o próximo concurso de verdade e avisa se a sua base ficou para trás. Antes, os jogos podiam ficar para um concurso já sorteado.\nResultado de um mês com jogos do mês anterior: o resumo mostra o mês em que os jogos foram salvos.\nO aviso \"A CAIXA não respondeu\" não aparece mais quando a CAIXA respondeu e só não havia concurso novo.\nImpressor: quando os jogos são para a Mega da Virada, ele já abre no volante especial e explica por quê. Você pode trocar para o comum.\nA teimosinha escolhida em Jogos prontos e no Exportar já vai marcada para a folha, e o Impressor recebe sempre todos os jogos.",
-  "pub_date": "2026-12-25T11:31:27Z",
+  "version": "0.17.3",
+  "notes": "⚙ Preferências: um cartão novo em Sobre e meus dados (e um atalho no pé do menu).\n🔠 Tamanho do texto: A−, A e A+ mudam a tela inteira, de 90% a 130%.\n◐ Alto contraste: textos apagados e linhas finas ficam bem mais claros, em todas as telas.\n✨ Menos animação: a roleta, o globo, o radar e os números que caem no Gerar ficam parados. Quem já usava \"Animações: menos\" continua com ela ligada.\n🔔 O Vigia de sorteios e a Encruzilhada também podem ser ligados e desligados ali.\n🖨 Corrigido: com menos animação ligada, imprimir uma tela com Ctrl+P saía em branco; e, em janela estreita, nada mais cobre o botão Imprimir do Impressor.\nOs volantes e as folhas impressas não mudam: saem sempre do mesmo tamanho e da mesma cor.",
+  "pub_date": "2026-12-27T21:34:39Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3NYWmk3and4NFpXMEs4bFRBRGh3WFN3a0FUZnF1RjhmLy9XWlByT2pSa1pPeXg5d1gwdnkyQ2VxbHBORUovRFZXNXlUNytna1NTVmJmajlBdm1MTGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk4Mjg3CWZpbGU6TVBMXzAuMTcuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNy4yCm12WllqaHl3QldwSWJ2enNKZmkvTEh1M3pNYWFBZjBTcU1qMlpDajArL0xxTGpFbHdtcW5uUG95MDIvTnZWSkF0WkxwQVhiM2kvNE02MituR0N4eURRPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.17.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb210S3dRNG02ZXNsOXJBbW5kUDY3eVd2QUNOMTJsK3VIMnY0RGVQenp5ajVXQmJxcjIyRW9vaGU3T0U3TGdVUVloSE8wdFZmWTZMMGVYWmllZ0VVSGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDA3Mjc5CWZpbGU6TVBMXzAuMTcuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNy4zCkVxR1pkVHdHWUtrUG9vRDRoOSs0bFZqSWVjaFNwbzYwMXJJYndwVmRZNnlZMkpQNWd5TDY3VDFhUDltME1wdm1hWEZ1VXl3Y1V0aFJtZlRNcFVUckJ3PT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.17.3_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3NYWmk3and4NFpXMEs4bFRBRGh3WFN3a0FUZnF1RjhmLy9XWlByT2pSa1pPeXg5d1gwdnkyQ2VxbHBORUovRFZXNXlUNytna1NTVmJmajlBdm1MTGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk4Mjg3CWZpbGU6TVBMXzAuMTcuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNy4yCm12WllqaHl3QldwSWJ2enNKZmkvTEh1M3pNYWFBZjBTcU1qMlpDajArL0xxTGpFbHdtcW5uUG95MDIvTnZWSkF0WkxwQVhiM2kvNE02MituR0N4eURRPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.17.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb210S3dRNG02ZXNsOXJBbW5kUDY3eVd2QUNOMTJsK3VIMnY0RGVQenp5ajVXQmJxcjIyRW9vaGU3T0U3TGdVUVloSE8wdFZmWTZMMGVYWmllZ0VVSGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDA3Mjc5CWZpbGU6TVBMXzAuMTcuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNy4zCkVxR1pkVHdHWUtrUG9vRDRoOSs0bFZqSWVjaFNwbzYwMXJJYndwVmRZNnlZMkpQNWd5TDY3VDFhUDltME1wdm1hWEZ1VXl3Y1V0aFJtZlRNcFVUckJ3PT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.17.3_x64-setup.exe"
     }
   }
 }
