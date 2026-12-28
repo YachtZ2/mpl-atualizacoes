@@ -1,15 +1,15 @@
 {
-  "version": "0.17.3",
-  "notes": "⚙ Preferências: um cartão novo em Sobre e meus dados (e um atalho no pé do menu).\n🔠 Tamanho do texto: A−, A e A+ mudam a tela inteira, de 90% a 130%.\n◐ Alto contraste: textos apagados e linhas finas ficam bem mais claros, em todas as telas.\n✨ Menos animação: a roleta, o globo, o radar e os números que caem no Gerar ficam parados. Quem já usava \"Animações: menos\" continua com ela ligada.\n🔔 O Vigia de sorteios e a Encruzilhada também podem ser ligados e desligados ali.\n🖨 Corrigido: com menos animação ligada, imprimir uma tela com Ctrl+P saía em branco; e, em janela estreita, nada mais cobre o botão Imprimir do Impressor.\nOs volantes e as folhas impressas não mudam: saem sempre do mesmo tamanho e da mesma cor.",
-  "pub_date": "2026-12-27T21:34:39Z",
+  "version": "0.17.4",
+  "notes": "🍀 Corrigido, +Milionária: a janela \"Resultado chegou\" podia dizer que nenhum jogo foi premiado mesmo com jogo na faixa (por exemplo, 3 acertos + 1 trevo). Agora ela olha as dezenas e os trevos de cada jogo.\nCom 6 acertos e os 2 trevos no mesmo jogo, a janela mostra a faixa principal e os cuidados com o bilhete.\nO Diário de bordo já mostrava certo; nada muda nos jogos salvos nem nos volantes.",
+  "pub_date": "2026-12-28T13:44:02Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb210S3dRNG02ZXNsOXJBbW5kUDY3eVd2QUNOMTJsK3VIMnY0RGVQenp5ajVXQmJxcjIyRW9vaGU3T0U3TGdVUVloSE8wdFZmWTZMMGVYWmllZ0VVSGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDA3Mjc5CWZpbGU6TVBMXzAuMTcuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNy4zCkVxR1pkVHdHWUtrUG9vRDRoOSs0bFZqSWVjaFNwbzYwMXJJYndwVmRZNnlZMkpQNWd5TDY3VDFhUDltME1wdm1hWEZ1VXl3Y1V0aFJtZlRNcFVUckJ3PT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.17.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2lWZ3NlZjdYNjNvSUtMVk80QnR5RllzbWxoL1JCUUtZSTdPVlJGQmhqSk5GWGRIZ2NTZmVLZVpGVG1mbzZ6S2VCeW9rUTVmdmkvK2NWRDVQTUNnUVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY1NDQyCWZpbGU6TVBMXzAuMTcuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNy40CkxjVE4wVGdKejRpN3ppeERlQkVlZjJQczBmLyszSGpNa081K0VaUkszTDhhL0R6YXFDcjNRcTkvQ0tRbk90NVYySktsQ2luWkIxaHd1WEtHeDcxSEFnPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.17.4_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb210S3dRNG02ZXNsOXJBbW5kUDY3eVd2QUNOMTJsK3VIMnY0RGVQenp5ajVXQmJxcjIyRW9vaGU3T0U3TGdVUVloSE8wdFZmWTZMMGVYWmllZ0VVSGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDA3Mjc5CWZpbGU6TVBMXzAuMTcuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNy4zCkVxR1pkVHdHWUtrUG9vRDRoOSs0bFZqSWVjaFNwbzYwMXJJYndwVmRZNnlZMkpQNWd5TDY3VDFhUDltME1wdm1hWEZ1VXl3Y1V0aFJtZlRNcFVUckJ3PT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.17.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2lWZ3NlZjdYNjNvSUtMVk80QnR5RllzbWxoL1JCUUtZSTdPVlJGQmhqSk5GWGRIZ2NTZmVLZVpGVG1mbzZ6S2VCeW9rUTVmdmkvK2NWRDVQTUNnUVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY1NDQyCWZpbGU6TVBMXzAuMTcuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNy40CkxjVE4wVGdKejRpN3ppeERlQkVlZjJQczBmLyszSGpNa081K0VaUkszTDhhL0R6YXFDcjNRcTkvQ0tRbk90NVYySktsQ2luWkIxaHd1WEtHeDcxSEFnPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.17.4_x64-setup.exe"
     }
   }
 }
