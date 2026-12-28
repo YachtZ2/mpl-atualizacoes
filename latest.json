@@ -1,15 +1,15 @@
 {
-  "version": "0.17.4",
-  "notes": "🍀 Corrigido, +Milionária: a janela \"Resultado chegou\" podia dizer que nenhum jogo foi premiado mesmo com jogo na faixa (por exemplo, 3 acertos + 1 trevo). Agora ela olha as dezenas e os trevos de cada jogo.\nCom 6 acertos e os 2 trevos no mesmo jogo, a janela mostra a faixa principal e os cuidados com o bilhete.\nO Diário de bordo já mostrava certo; nada muda nos jogos salvos nem nos volantes.",
-  "pub_date": "2026-12-28T13:44:02Z",
+  "version": "0.18.0",
+  "notes": "🎱 Resultado chegou: agora as bolinhas saem do globo, uma a uma, na ordem do sorteio (na Dupla Sena, da menor para a maior). O tempo acompanha a loteria: a Quina leva uns 3 segundos e a Lotomania, 8. Um clique pula para o final.\n▶ Ver de novo repete o sorteio, e \"Ver os jogos, com os acertos\" mostra o prêmio de cada jogo seu na mesma janela.\n▶ Resultado, no Diário: abre essa janela de novo para qualquer lista já conferida.\n📷 Salvar imagem: na janela do resultado, faz uma foto com o sorteio, os seus jogos e o prêmio de cada um, pronta para mandar à lotérica.\n✨ Animações novas: os jogos prontos são distribuídos como cartas, o bilhete entra no diário ao salvar, os acertos acendem no Conferidor, a folha sai na prévia do Impressor, e tem mais no Desenhar, no Papiro, no Radar e no Lab Quant.\n🧪 Modo teste: a tela ganha uma moldura âmbar enquanto ele estiver ligado, para você não esquecer.\n📅 Dia de Sorte e Timemania: a janela diz quando o jogo ganhou pelo mês ou pelo time.\n🔠 Corrigido: com a letra grande, a janela Jogos salvos abria no meio e escondia o título.\nQuem prefere tudo parado: Preferências, Menos animação. Os volantes impressos não mudam.",
+  "pub_date": "2026-12-28T14:19:35Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2lWZ3NlZjdYNjNvSUtMVk80QnR5RllzbWxoL1JCUUtZSTdPVlJGQmhqSk5GWGRIZ2NTZmVLZVpGVG1mbzZ6S2VCeW9rUTVmdmkvK2NWRDVQTUNnUVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY1NDQyCWZpbGU6TVBMXzAuMTcuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNy40CkxjVE4wVGdKejRpN3ppeERlQkVlZjJQczBmLyszSGpNa081K0VaUkszTDhhL0R6YXFDcjNRcTkvQ0tRbk90NVYySktsQ2luWkIxaHd1WEtHeDcxSEFnPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.17.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2hLQ29ZTHpSajROWDdGVzhOQWkrZjNlTXBnUno3UzRWRyt0d2h6M1lQYkdyVHMvUGp2VWc3OVk3TWtOU0ZBSmhUUVJDVjh6TzhkSmxRb3IyQ25LSFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY3NTc1CWZpbGU6TVBMXzAuMTguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xOC4wCjdFelJRRTBxU1lWaXNXMm5Iai9LRFZKV1d4UUgxK2F6ODhISzJ0U1FmeGdmT2hsSnBTcFRia3NyU0VwMDBoZXdtWHp4Qk4rRnY0L1pJN2dYdzFFckNBPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.18.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2lWZ3NlZjdYNjNvSUtMVk80QnR5RllzbWxoL1JCUUtZSTdPVlJGQmhqSk5GWGRIZ2NTZmVLZVpGVG1mbzZ6S2VCeW9rUTVmdmkvK2NWRDVQTUNnUVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY1NDQyCWZpbGU6TVBMXzAuMTcuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNy40CkxjVE4wVGdKejRpN3ppeERlQkVlZjJQczBmLyszSGpNa081K0VaUkszTDhhL0R6YXFDcjNRcTkvQ0tRbk90NVYySktsQ2luWkIxaHd1WEtHeDcxSEFnPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.17.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2hLQ29ZTHpSajROWDdGVzhOQWkrZjNlTXBnUno3UzRWRyt0d2h6M1lQYkdyVHMvUGp2VWc3OVk3TWtOU0ZBSmhUUVJDVjh6TzhkSmxRb3IyQ25LSFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY3NTc1CWZpbGU6TVBMXzAuMTguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xOC4wCjdFelJRRTBxU1lWaXNXMm5Iai9LRFZKV1d4UUgxK2F6ODhISzJ0U1FmeGdmT2hsSnBTcFRia3NyU0VwMDBoZXdtWHp4Qk4rRnY0L1pJN2dYdzFFckNBPT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.18.0_x64-setup.exe"
     }
   }
 }
