@@ -1,15 +1,15 @@
 {
-  "version": "0.19.1",
-  "notes": "💡 Dicas: na primeira visita a cada tela, a dica volta a abrir pequena, no canto, agora com o botão ▶ Ver em vídeo. Clicando na lâmpada 💡, ela abre grande, já com o vídeo.\n💾 Ordem do sorteio: o que você completa em Análise › Estatísticas vai na hora para a pasta MPL-dados. Antes, só ia quando saía um concurso novo.",
-  "pub_date": "2026-12-30T22:23:28Z",
+  "version": "0.20.0",
+  "notes": "📆 Constância nos Jogos prontos: monta a aposta do dia em conjunto para premiar em mais concursos, com tamanhos misturados (ex.: 50 de 15 e 3 de 16), na Lotofácil, Quina, Dia de Sorte e +Milionária. 🛡 Cercar nos Cenários: os jogos novos contam com os que você já fez para o concurso. Datas e prêmios completados vão na hora para a pasta MPL-dados.",
+  "pub_date": "2027-01-02T16:12:05Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3Y5dlVZVk9EdXFCWGFtbHlWL3pXVFpqTGkzeWlKTUNuV1BqUWE4STRWdkI3ejVaZktPb0Rsc2E2Z2hLTi9CYit1dURjQzgzdVFxTG1qSjl0Vno5bHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjY5NDA4CWZpbGU6TVBMXzAuMTkuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xOS4xCitxUGFSNXN3LzI0SUs1T2dqZVpmME5QTUg0VWE0cDRHaVVaMWcxRlpBaDE4SXY2M21MeEtPK1RZVVNMOTBSRTNwSlB0OG9WeFd0ditlOGQ0K1NZVkRRPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.19.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2t1MDJOdVNMUjJCRjZpSmUxTDVKUlEzNUNmY2ExYXR0WUljOTJCZDY4Vk96SUhTMzBRVjFZenBTU2Q0TmNIZ3RjaUlLWnlUOU1aTUFrd2k2b24rQ2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTA2MzI0CWZpbGU6TVBMXzAuMjAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMC4wCnJnNElJbnB6b1QzYmo3SXFxZzZkVnAyUDhYMThBamVvakQxYkptak1LTk1VNEdxZndsYzQvUWsrcmh4Qld1Q2doOHd6ZlBkYjlZUHpiL3RPZXlSYkN3PT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.20.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb3Y5dlVZVk9EdXFCWGFtbHlWL3pXVFpqTGkzeWlKTUNuV1BqUWE4STRWdkI3ejVaZktPb0Rsc2E2Z2hLTi9CYit1dURjQzgzdVFxTG1qSjl0Vno5bHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjY5NDA4CWZpbGU6TVBMXzAuMTkuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xOS4xCitxUGFSNXN3LzI0SUs1T2dqZVpmME5QTUg0VWE0cDRHaVVaMWcxRlpBaDE4SXY2M21MeEtPK1RZVVNMOTBSRTNwSlB0OG9WeFd0ditlOGQ0K1NZVkRRPT0K",
-      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.19.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTakVoRnpJbFVzb2t1MDJOdVNMUjJCRjZpSmUxTDVKUlEzNUNmY2ExYXR0WUljOTJCZDY4Vk96SUhTMzBRVjFZenBTU2Q0TmNIZ3RjaUlLWnlUOU1aTUFrd2k2b24rQ2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTA2MzI0CWZpbGU6TVBMXzAuMjAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMC4wCnJnNElJbnB6b1QzYmo3SXFxZzZkVnAyUDhYMThBamVvakQxYkptak1LTk1VNEdxZndsYzQvUWsrcmh4Qld1Q2doOHd6ZlBkYjlZUHpiL3RPZXlSYkN3PT0K",
+      "url": "https://raw.githubusercontent.com/YachtZ2/mpl-atualizacoes/versoes/MPL_0.20.0_x64-setup.exe"
     }
   }
 }
